@@ -1,0 +1,95 @@
+/* Shared by the signed-in app and the isolated demo. Keep the set in focus. */
+.demo-banner-compact {
+  display: block;
+  padding: 0 12px;
+  margin: 0 0 12px;
+  border-radius: 12px;
+  background: var(--card);
+  color: var(--muted);
+}
+.demo-banner-compact > summary {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 40px;
+  padding: 6px 0;
+  list-style: none;
+  font-size: 12px;
+}
+.demo-banner-compact > summary::-webkit-details-marker { display: none; }
+.demo-banner-compact > summary b { color: var(--accent); font-size: 12px; }
+.demo-banner-compact > summary > svg { margin-left: auto; }
+.demo-banner-compact[open] > summary > svg { transform: rotate(180deg); }
+.demo-banner-compact .demo-banner-body { padding: 0 0 4px; }
+.demo-banner-compact .demo-banner-actions { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.demo-banner-compact .demo-banner-actions > * { min-height: 44px; font-size: 13px; }
+
+html body .training-idle { gap: 12px; padding: 24px 20px !important; }
+html body .training-idle h2 { margin: 0 0 8px; font-size: 21px; }
+.training-idle > .secondary { width: 100%; }
+
+.plan-readiness { border-block: 1px solid var(--line); margin: 14px 0; padding: 0; }
+.plan-readiness > summary,
+.live-set-options > summary,
+.quick-more-options > summary {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  list-style: none;
+  font-size: 13px;
+  color: var(--muted);
+}
+.plan-readiness > summary::-webkit-details-marker,
+.live-set-options > summary::-webkit-details-marker,
+.quick-more-options > summary::-webkit-details-marker { display: none; }
+.plan-readiness > summary > span { margin-left: auto; color: var(--ink); }
+.live-set-options > summary > svg,
+.quick-more-options > summary > svg { margin-left: auto; }
+.plan-readiness[open] > summary > svg,
+.live-set-options[open] > summary > svg { transform: rotate(180deg); }
+.quick-more-options[open] > summary > svg { transform: rotate(90deg); }
+.readiness-check.is-compact { padding: 0 0 12px; }
+.readiness-check.is-compact .readiness-options { margin: 4px 0; }
+.readiness-check.is-compact .readiness-light { margin-top: 12px; }
+
+html body .training-simple .session-progress { margin: 7px 0 10px; }
+html body .training-simple .active-exercise-head { gap: 10px; margin-bottom: 10px; }
+html body .training-simple .active-exercise-head h2 { margin: 3px 0; line-height: 1.25; }
+html body .training-simple .live-entry-switch { margin-bottom: 8px; padding: 3px; }
+html body .training-simple .live-entry-switch > button { min-height: 40px; padding: 7px 8px; font-size: 13px; }
+html body .training-simple .set-status { margin-block: 6px 10px; }
+html body .training-simple .single-set-card { min-height: 0; padding: 12px; }
+html body .training-simple .single-set-saved:empty { display: none; }
+html body .training-simple .quick-entry.is-inline { border: 0; background: transparent; padding: 0; border-radius: 0; }
+.training-simple .quick-set-card { padding: 12px; }
+.training-simple .quick-set-card > header { margin-bottom: 10px; }
+.training-simple .quick-confirm-one { margin-top: 10px; }
+.training-simple .quick-future-sets { margin: 8px 0 0; }
+html body .training-simple .quick-more-options,
+html body .training-simple .live-set-options { padding: 0; margin: 0; border: 0; }
+html body .training-simple .quick-coach-info { padding: 0; margin: 0; border: 0; background: transparent; }
+.training-simple .quick-coach-info > summary { justify-content: space-between; }
+.training-simple .quick-coach-info > summary::after { content: '+'; font-size: 16px; }
+.training-simple .quick-coach-info[open] > summary::after { content: '−'; }
+.training-simple .quick-save-help { text-align: left; font-size: 12px; }
+html body .training-simple .live-set-options .live-set-count-control { margin: 0; }
+html body .training-simple .live-visible-actions { gap: 8px; }
+html body .training-simple .live-visible-actions > .live-add-exercise,
+html body .training-simple .live-visible-actions > .training-actions-trigger {
+  flex: 1 1 120px;
+  min-height: 44px;
+  padding: 8px;
+  background: transparent;
+  color: var(--muted);
+  border: 1px solid var(--line);
+  font-size: 12px;
+  font-weight: 550;
+}
+@media (max-width: 760px) {
+  html body .training-active .workspace > main { padding-top: 10px; }
+  html body .training-simple .focus { padding: 12px; }
+  html body .training-simple .active-exercise-head .exercise-picture { width: 38px; height: 38px; flex: 0 0 38px; }
+  html body .training-simple .active-exercise-head h2 { font-size: 18px; }
+  html body .training-simple .exercise-info-button { min-height: 44px; }
+}

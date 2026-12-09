@@ -1,0 +1,2522 @@
+{
+  "squat": {
+    "image": "/exercise-media/ruhig-fit/squat-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/squat-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "legpress": {
+    "image": "/exercise-media/ruhig-fit/legpress-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/legpress-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "goblet": {
+    "image": "/exercise-media/ruhig-fit/goblet-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/goblet-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "bench": {
+    "image": "/exercise-media/ruhig-fit/bench-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/bench-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "chest": {
+    "image": "/exercise-media/ruhig-fit/chest-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/chest-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "dbbench": {
+    "image": "/exercise-media/ruhig-fit/dbbench-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/dbbench-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "lat": {
+    "image": "/exercise-media/ruhig-fit/lat-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/lat-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "pullup": {
+    "image": "/exercise-media/ruhig-fit/pullup-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/pullup-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "row": {
+    "image": "/exercise-media/ruhig-fit/row-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/row-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "dbrow": {
+    "image": "/exercise-media/ruhig-fit/dbrow-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/dbrow-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "rdl": {
+    "image": "/exercise-media/ruhig-fit/rdl-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/rdl-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "hip": {
+    "image": "/exercise-media/ruhig-fit/hip-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/hip-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "shoulder": {
+    "image": "/exercise-media/ruhig-fit/shoulder-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/shoulder-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "shoulderm": {
+    "image": "/exercise-media/ruhig-fit/shoulderm-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/shoulderm-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "curl": {
+    "image": "/exercise-media/ruhig-fit/curl-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/curl-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "triceps": {
+    "image": "/exercise-media/ruhig-fit/triceps-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/triceps-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-0-0": {
+    "image": "/exercise-media/ruhig-fit/gym-0-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-0-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-0-1": {
+    "image": "/exercise-media/ruhig-fit/gym-0-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-0-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-0-2": {
+    "image": "/exercise-media/ruhig-fit/gym-0-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-0-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-1-0": {
+    "image": "/exercise-media/ruhig-fit/gym-1-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-1-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-1-1": {
+    "image": "/exercise-media/ruhig-fit/gym-1-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-1-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-1-2": {
+    "image": "/exercise-media/ruhig-fit/gym-1-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-1-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-1-3": {
+    "image": "/exercise-media/ruhig-fit/gym-1-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-1-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-2-0": {
+    "image": "/exercise-media/ruhig-fit/gym-2-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-2-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-2-1": {
+    "image": "/exercise-media/ruhig-fit/gym-2-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-2-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-2-2": {
+    "image": "/exercise-media/ruhig-fit/gym-2-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-2-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-3-0": {
+    "image": "/exercise-media/ruhig-fit/gym-3-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-3-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-3-1": {
+    "image": "/exercise-media/ruhig-fit/gym-3-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-3-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-3-2": {
+    "image": "/exercise-media/ruhig-fit/gym-3-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-3-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-3-3": {
+    "image": "/exercise-media/ruhig-fit/gym-3-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-3-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-3-4": {
+    "image": "/exercise-media/ruhig-fit/gym-3-4-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-3-4-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-4-0": {
+    "image": "/exercise-media/ruhig-fit/gym-4-0-mechanics-v2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-4-0-mechanics-v2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-5-0": {
+    "image": "/exercise-media/ruhig-fit/gym-5-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-5-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-5-1": {
+    "image": "/exercise-media/ruhig-fit/gym-5-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-5-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-6-0": {
+    "image": "/exercise-media/ruhig-fit/gym-6-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-6-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-6-1": {
+    "image": "/exercise-media/ruhig-fit/gym-6-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-6-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-6-2": {
+    "image": "/exercise-media/ruhig-fit/gym-6-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-6-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-6-3": {
+    "image": "/exercise-media/ruhig-fit/gym-6-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-6-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-7-0": {
+    "image": "/exercise-media/ruhig-fit/gym-7-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-7-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-7-1": {
+    "image": "/exercise-media/ruhig-fit/gym-7-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-7-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-8-0": {
+    "image": "/exercise-media/ruhig-fit/gym-8-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-8-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-8-1": {
+    "image": "/exercise-media/ruhig-fit/gym-8-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-8-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-8-2": {
+    "image": "/exercise-media/ruhig-fit/gym-8-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-8-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-8-3": {
+    "image": "/exercise-media/ruhig-fit/gym-8-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-8-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-8-4": {
+    "image": "/exercise-media/ruhig-fit/gym-8-4-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-8-4-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-9-0": {
+    "image": "/exercise-media/ruhig-fit/gym-9-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-9-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-9-1": {
+    "image": "/exercise-media/ruhig-fit/gym-9-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-9-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-9-2": {
+    "image": "/exercise-media/ruhig-fit/gym-9-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-9-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-10-0": {
+    "image": "/exercise-media/ruhig-fit/gym-10-0-mechanics-v2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-10-0-mechanics-v2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-11-0": {
+    "image": "/exercise-media/ruhig-fit/gym-11-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-11-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-11-1": {
+    "image": "/exercise-media/ruhig-fit/gym-11-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-11-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-11-2": {
+    "image": "/exercise-media/ruhig-fit/gym-11-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-11-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-11-3": {
+    "image": "/exercise-media/ruhig-fit/gym-11-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-11-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-11-4": {
+    "image": "/exercise-media/ruhig-fit/gym-11-4-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-11-4-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-12-0": {
+    "image": "/exercise-media/ruhig-fit/gym-12-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-12-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-12-1": {
+    "image": "/exercise-media/ruhig-fit/gym-12-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-12-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-12-2": {
+    "image": "/exercise-media/ruhig-fit/gym-12-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-12-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-12-3": {
+    "image": "/exercise-media/ruhig-fit/gym-12-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-12-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-13-0": {
+    "image": "/exercise-media/ruhig-fit/gym-13-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-13-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-13-1": {
+    "image": "/exercise-media/ruhig-fit/gym-13-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-13-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-14-0": {
+    "image": "/exercise-media/ruhig-fit/gym-14-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-14-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-14-1": {
+    "image": "/exercise-media/ruhig-fit/gym-14-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-14-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-14-2": {
+    "image": "/exercise-media/ruhig-fit/gym-14-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-14-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-15-0": {
+    "image": "/exercise-media/ruhig-fit/gym-15-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-15-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-16-0": {
+    "image": "/exercise-media/ruhig-fit/gym-16-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-16-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-17-0": {
+    "image": "/exercise-media/ruhig-fit/gym-17-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-17-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-18-0": {
+    "image": "/exercise-media/ruhig-fit/gym-18-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-18-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-18-1": {
+    "image": "/exercise-media/ruhig-fit/gym-18-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-18-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-19-0": {
+    "image": "/exercise-media/ruhig-fit/gym-19-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-19-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-20-0": {
+    "image": "/exercise-media/ruhig-fit/gym-20-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-20-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-20-1": {
+    "image": "/exercise-media/ruhig-fit/gym-20-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-20-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-21-0": {
+    "image": "/exercise-media/ruhig-fit/gym-21-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-21-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-21-1": {
+    "image": "/exercise-media/ruhig-fit/gym-21-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-21-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-22-0": {
+    "image": "/exercise-media/ruhig-fit/gym-22-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-22-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-23-0": {
+    "image": "/exercise-media/ruhig-fit/gym-23-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-23-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-23-1": {
+    "image": "/exercise-media/ruhig-fit/gym-23-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-23-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-24-0": {
+    "image": "/exercise-media/ruhig-fit/gym-24-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-24-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-24-1": {
+    "image": "/exercise-media/ruhig-fit/gym-24-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-24-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-25-0": {
+    "image": "/exercise-media/ruhig-fit/gym-25-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-25-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-26-0": {
+    "image": "/exercise-media/ruhig-fit/gym-26-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-26-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-27-0": {
+    "image": "/exercise-media/ruhig-fit/gym-27-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-27-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-28-0": {
+    "image": "/exercise-media/ruhig-fit/gym-28-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-28-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-28-1": {
+    "image": "/exercise-media/ruhig-fit/gym-28-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-28-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-29-0": {
+    "image": "/exercise-media/ruhig-fit/gym-29-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-29-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-29-1": {
+    "image": "/exercise-media/ruhig-fit/gym-29-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-29-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-30-0": {
+    "image": "/exercise-media/ruhig-fit/gym-30-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-30-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-31-0": {
+    "image": "/exercise-media/ruhig-fit/gym-31-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-31-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-32-0": {
+    "image": "/exercise-media/ruhig-fit/gym-32-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-32-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-33-0": {
+    "image": "/exercise-media/ruhig-fit/gym-33-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-33-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-33-1": {
+    "image": "/exercise-media/ruhig-fit/gym-33-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-33-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-33-2": {
+    "image": "/exercise-media/ruhig-fit/gym-33-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-33-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-33-3": {
+    "image": "/exercise-media/ruhig-fit/gym-33-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-33-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-34-0": {
+    "image": "/exercise-media/ruhig-fit/gym-34-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-34-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-35-0": {
+    "image": "/exercise-media/ruhig-fit/gym-35-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-35-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-35-1": {
+    "image": "/exercise-media/ruhig-fit/gym-35-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-35-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-36-0": {
+    "image": "/exercise-media/ruhig-fit/gym-36-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-36-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-36-1": {
+    "image": "/exercise-media/ruhig-fit/gym-36-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-36-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-36-2": {
+    "image": "/exercise-media/ruhig-fit/gym-36-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-36-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-36-3": {
+    "image": "/exercise-media/ruhig-fit/gym-36-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-36-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-36-4": {
+    "image": "/exercise-media/ruhig-fit/gym-36-4-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-36-4-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-37-0": {
+    "image": "/exercise-media/ruhig-fit/gym-37-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-37-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-38-0": {
+    "image": "/exercise-media/ruhig-fit/gym-38-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-38-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-38-1": {
+    "image": "/exercise-media/ruhig-fit/gym-38-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-38-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-38-2": {
+    "image": "/exercise-media/ruhig-fit/gym-38-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-38-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-38-3": {
+    "image": "/exercise-media/ruhig-fit/gym-38-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-38-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-38-4": {
+    "image": "/exercise-media/ruhig-fit/gym-38-4-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-38-4-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-38-5": {
+    "image": "/exercise-media/ruhig-fit/gym-38-5-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-38-5-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-39-0": {
+    "image": "/exercise-media/ruhig-fit/gym-39-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-39-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-39-1": {
+    "image": "/exercise-media/ruhig-fit/gym-39-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-39-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-39-2": {
+    "image": "/exercise-media/ruhig-fit/gym-39-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-39-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-40-0": {
+    "image": "/exercise-media/ruhig-fit/gym-40-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-40-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-40-1": {
+    "image": "/exercise-media/ruhig-fit/gym-40-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-40-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-41-0": {
+    "image": "/exercise-media/ruhig-fit/gym-41-0-mechanics-v2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-41-0-mechanics-v2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-42-0": {
+    "image": "/exercise-media/ruhig-fit/gym-42-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-42-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-42-1": {
+    "image": "/exercise-media/ruhig-fit/gym-42-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-42-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-43-0": {
+    "image": "/exercise-media/ruhig-fit/gym-43-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-43-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-43-1": {
+    "image": "/exercise-media/ruhig-fit/gym-43-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-43-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-43-2": {
+    "image": "/exercise-media/ruhig-fit/gym-43-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-43-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-44-0": {
+    "image": "/exercise-media/ruhig-fit/gym-44-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-44-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-44-1": {
+    "image": "/exercise-media/ruhig-fit/gym-44-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-44-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-44-2": {
+    "image": "/exercise-media/ruhig-fit/gym-44-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-44-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-44-3": {
+    "image": "/exercise-media/ruhig-fit/gym-44-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-44-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-45-0": {
+    "image": "/exercise-media/ruhig-fit/gym-45-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-45-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-45-1": {
+    "image": "/exercise-media/ruhig-fit/gym-45-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-45-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-45-2": {
+    "image": "/exercise-media/ruhig-fit/gym-45-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-45-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-46-0": {
+    "image": "/exercise-media/ruhig-fit/gym-46-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-46-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-46-1": {
+    "image": "/exercise-media/ruhig-fit/gym-46-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-46-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-46-2": {
+    "image": "/exercise-media/ruhig-fit/gym-46-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-46-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-46-3": {
+    "image": "/exercise-media/ruhig-fit/gym-46-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-46-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-47-0": {
+    "image": "/exercise-media/ruhig-fit/gym-47-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-47-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-47-1": {
+    "image": "/exercise-media/ruhig-fit/gym-47-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-47-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-48-0": {
+    "image": "/exercise-media/ruhig-fit/gym-48-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-48-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-48-1": {
+    "image": "/exercise-media/ruhig-fit/gym-48-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-48-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-48-2": {
+    "image": "/exercise-media/ruhig-fit/gym-48-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-48-2-thumb.webp",
+    "phases": [
+      "Position einnehmen",
+      "Position halten",
+      "Position halten"
+    ]
+  },
+  "gym-49-0": {
+    "image": "/exercise-media/ruhig-fit/gym-49-0-mechanics-v2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-49-0-mechanics-v2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-49-1": {
+    "image": "/exercise-media/ruhig-fit/gym-49-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-49-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-49-2": {
+    "image": "/exercise-media/ruhig-fit/gym-49-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-49-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-50-0": {
+    "image": "/exercise-media/ruhig-fit/gym-50-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-50-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-50-1": {
+    "image": "/exercise-media/ruhig-fit/gym-50-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-50-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-51-0": {
+    "image": "/exercise-media/ruhig-fit/gym-51-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-51-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-52-0": {
+    "image": "/exercise-media/ruhig-fit/gym-52-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-52-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-53-0": {
+    "image": "/exercise-media/ruhig-fit/gym-53-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-53-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-53-1": {
+    "image": "/exercise-media/ruhig-fit/gym-53-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-53-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-54-0": {
+    "image": "/exercise-media/ruhig-fit/gym-54-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-54-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-55-0": {
+    "image": "/exercise-media/ruhig-fit/gym-55-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-55-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-55-1": {
+    "image": "/exercise-media/ruhig-fit/gym-55-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-55-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-56-0": {
+    "image": "/exercise-media/ruhig-fit/gym-56-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-56-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-56-1": {
+    "image": "/exercise-media/ruhig-fit/gym-56-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-56-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-57-0": {
+    "image": "/exercise-media/ruhig-fit/gym-57-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-57-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-58-0": {
+    "image": "/exercise-media/ruhig-fit/gym-58-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-58-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-59-0": {
+    "image": "/exercise-media/ruhig-fit/gym-59-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-59-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-60-0": {
+    "image": "/exercise-media/ruhig-fit/gym-60-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-60-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-61-0": {
+    "image": "/exercise-media/ruhig-fit/gym-61-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-61-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-61-1": {
+    "image": "/exercise-media/ruhig-fit/gym-61-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-61-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-61-2": {
+    "image": "/exercise-media/ruhig-fit/gym-61-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-61-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-62-0": {
+    "image": "/exercise-media/ruhig-fit/gym-62-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-62-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-63-0": {
+    "image": "/exercise-media/ruhig-fit/gym-63-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-63-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-64-0": {
+    "image": "/exercise-media/ruhig-fit/gym-64-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-64-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-65-0": {
+    "image": "/exercise-media/ruhig-fit/gym-65-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-65-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-65-1": {
+    "image": "/exercise-media/ruhig-fit/gym-65-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-65-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-65-2": {
+    "image": "/exercise-media/ruhig-fit/gym-65-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-65-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-65-3": {
+    "image": "/exercise-media/ruhig-fit/gym-65-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-65-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-65-4": {
+    "image": "/exercise-media/ruhig-fit/gym-65-4-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-65-4-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-65-5": {
+    "image": "/exercise-media/ruhig-fit/gym-65-5-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-65-5-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-66-0": {
+    "image": "/exercise-media/ruhig-fit/gym-66-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-66-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-67-0": {
+    "image": "/exercise-media/ruhig-fit/gym-67-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-67-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-67-1": {
+    "image": "/exercise-media/ruhig-fit/gym-67-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-67-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-68-0": {
+    "image": "/exercise-media/ruhig-fit/gym-68-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-68-0-thumb.webp",
+    "phases": [
+      "Position einnehmen",
+      "Position halten",
+      "Position halten"
+    ]
+  },
+  "gym-68-1": {
+    "image": "/exercise-media/ruhig-fit/gym-68-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-68-1-thumb.webp",
+    "phases": [
+      "Position einnehmen",
+      "Position halten",
+      "Position halten"
+    ]
+  },
+  "gym-68-2": {
+    "image": "/exercise-media/ruhig-fit/gym-68-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-68-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-68-3": {
+    "image": "/exercise-media/ruhig-fit/gym-68-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-68-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-68-4": {
+    "image": "/exercise-media/ruhig-fit/gym-68-4-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-68-4-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-69-0": {
+    "image": "/exercise-media/ruhig-fit/gym-69-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-69-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-70-0": {
+    "image": "/exercise-media/ruhig-fit/gym-70-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-70-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-70-1": {
+    "image": "/exercise-media/ruhig-fit/gym-70-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-70-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-71-0": {
+    "image": "/exercise-media/ruhig-fit/gym-71-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-71-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-72-0": {
+    "image": "/exercise-media/ruhig-fit/gym-72-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-72-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-73-0": {
+    "image": "/exercise-media/ruhig-fit/gym-73-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-73-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-74-0": {
+    "image": "/exercise-media/ruhig-fit/gym-74-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-74-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-74-1": {
+    "image": "/exercise-media/ruhig-fit/gym-74-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-74-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-75-0": {
+    "image": "/exercise-media/ruhig-fit/gym-75-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-75-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-75-1": {
+    "image": "/exercise-media/ruhig-fit/gym-75-1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-75-1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-75-2": {
+    "image": "/exercise-media/ruhig-fit/gym-75-2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-75-2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-75-3": {
+    "image": "/exercise-media/ruhig-fit/gym-75-3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-75-3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-75-4": {
+    "image": "/exercise-media/ruhig-fit/gym-75-4-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-75-4-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-75-5": {
+    "image": "/exercise-media/ruhig-fit/gym-75-5-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-75-5-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "gym-76-0": {
+    "image": "/exercise-media/ruhig-fit/gym-76-0-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/gym-76-0-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-pullover-db": {
+    "image": "/exercise-media/ruhig-fit/extra-pullover-db-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-pullover-db-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-pullover-bb": {
+    "image": "/exercise-media/ruhig-fit/extra-pullover-bb-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-pullover-bb-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-pullover-ez": {
+    "image": "/exercise-media/ruhig-fit/extra-pullover-ez-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-pullover-ez-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-pullover-cable-lying": {
+    "image": "/exercise-media/ruhig-fit/extra-pullover-cable-lying-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-pullover-cable-lying-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-reverse-curl-bb": {
+    "image": "/exercise-media/ruhig-fit/extra-reverse-curl-bb-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-reverse-curl-bb-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-reverse-curl-ez": {
+    "image": "/exercise-media/ruhig-fit/extra-reverse-curl-ez-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-reverse-curl-ez-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-reverse-curl-db": {
+    "image": "/exercise-media/ruhig-fit/extra-reverse-curl-db-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-reverse-curl-db-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-belt-squat": {
+    "image": "/exercise-media/ruhig-fit/extra-belt-squat-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-belt-squat-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-sissy-squat": {
+    "image": "/exercise-media/ruhig-fit/extra-sissy-squat-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-sissy-squat-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-landmine-press": {
+    "image": "/exercise-media/ruhig-fit/extra-landmine-press-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-landmine-press-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-landmine-meadows-row": {
+    "image": "/exercise-media/ruhig-fit/extra-landmine-meadows-row-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-landmine-meadows-row-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-cable-external-rotation": {
+    "image": "/exercise-media/ruhig-fit/extra-cable-external-rotation-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-cable-external-rotation-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-cable-internal-rotation": {
+    "image": "/exercise-media/ruhig-fit/extra-cable-internal-rotation-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-cable-internal-rotation-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-db-external-rotation": {
+    "image": "/exercise-media/ruhig-fit/extra-db-external-rotation-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-db-external-rotation-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-ab-wheel": {
+    "image": "/exercise-media/ruhig-fit/extra-ab-wheel-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-ab-wheel-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-russian-twist": {
+    "image": "/exercise-media/ruhig-fit/extra-russian-twist-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-russian-twist-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-copenhagen-plank": {
+    "image": "/exercise-media/ruhig-fit/extra-copenhagen-plank-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-copenhagen-plank-thumb.webp",
+    "phases": [
+      "Position einnehmen",
+      "Position halten",
+      "Position halten"
+    ]
+  },
+  "extra-tibialis-machine": {
+    "image": "/exercise-media/ruhig-fit/extra-tibialis-machine-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-tibialis-machine-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-row": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-row-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-row-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-high-row": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-high-row-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-high-row-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-chest-press": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-chest-press-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-chest-press-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-reverse-fly": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-reverse-fly-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-reverse-fly-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-y-raise": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-y-raise-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-y-raise-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-curl": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-curl-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-curl-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-triceps": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-triceps-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-triceps-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-squat": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-squat-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-squat-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-lunge": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-lunge-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-lunge-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-leg-curl": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-leg-curl-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-leg-curl-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-hip-bridge": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-hip-bridge-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-hip-bridge-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-knee-tuck": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-knee-tuck-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-knee-tuck-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-trx-body-saw": {
+    "image": "/exercise-media/ruhig-fit/extra-trx-body-saw-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-trx-body-saw-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-row": {
+    "image": "/exercise-media/ruhig-fit/extra-band-row-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-row-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-lat-pulldown": {
+    "image": "/exercise-media/ruhig-fit/extra-band-lat-pulldown-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-lat-pulldown-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-pullover": {
+    "image": "/exercise-media/ruhig-fit/extra-band-pullover-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-pullover-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-chest-press": {
+    "image": "/exercise-media/ruhig-fit/extra-band-chest-press-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-chest-press-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-curl": {
+    "image": "/exercise-media/ruhig-fit/extra-band-curl-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-curl-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-triceps": {
+    "image": "/exercise-media/ruhig-fit/extra-band-triceps-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-triceps-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-lateral-raise": {
+    "image": "/exercise-media/ruhig-fit/extra-band-lateral-raise-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-lateral-raise-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-front-raise": {
+    "image": "/exercise-media/ruhig-fit/extra-band-front-raise-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-front-raise-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-face-pull": {
+    "image": "/exercise-media/ruhig-fit/extra-band-face-pull-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-face-pull-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-pull-apart": {
+    "image": "/exercise-media/ruhig-fit/extra-band-pull-apart-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-pull-apart-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-external-rotation": {
+    "image": "/exercise-media/ruhig-fit/extra-band-external-rotation-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-external-rotation-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-internal-rotation": {
+    "image": "/exercise-media/ruhig-fit/extra-band-internal-rotation-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-internal-rotation-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-good-morning": {
+    "image": "/exercise-media/ruhig-fit/extra-band-good-morning-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-good-morning-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-squat": {
+    "image": "/exercise-media/ruhig-fit/extra-band-squat-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-squat-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-glute-kickback": {
+    "image": "/exercise-media/ruhig-fit/extra-band-glute-kickback-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-glute-kickback-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-abduction": {
+    "image": "/exercise-media/ruhig-fit/extra-band-abduction-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-abduction-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-lateral-walk": {
+    "image": "/exercise-media/ruhig-fit/extra-band-lateral-walk-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-lateral-walk-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-band-clamshell": {
+    "image": "/exercise-media/ruhig-fit/extra-band-clamshell-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-band-clamshell-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-cable-chest-press-standing": {
+    "image": "/exercise-media/ruhig-fit/extra-cable-chest-press-standing-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-cable-chest-press-standing-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-cable-leg-curl-standing": {
+    "image": "/exercise-media/ruhig-fit/extra-cable-leg-curl-standing-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-cable-leg-curl-standing-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-cable-hip-flexion": {
+    "image": "/exercise-media/ruhig-fit/extra-cable-hip-flexion-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-cable-hip-flexion-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-assisted-dip-machine": {
+    "image": "/exercise-media/ruhig-fit/extra-assisted-dip-machine-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-assisted-dip-machine-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-db-deadlift": {
+    "image": "/exercise-media/ruhig-fit/extra-db-deadlift-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-db-deadlift-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-db-split-squat": {
+    "image": "/exercise-media/ruhig-fit/extra-db-split-squat-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-db-split-squat-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-kneeling-pushup": {
+    "image": "/exercise-media/ruhig-fit/extra-kneeling-pushup-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-kneeling-pushup-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-bodyweight-calfraise": {
+    "image": "/exercise-media/ruhig-fit/extra-bodyweight-calfraise-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-bodyweight-calfraise-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m1": {
+    "image": "/exercise-media/ruhig-fit/egym-m1-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m1-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m2": {
+    "image": "/exercise-media/ruhig-fit/egym-m2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m3": {
+    "image": "/exercise-media/ruhig-fit/egym-m3-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m3-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m4": {
+    "image": "/exercise-media/ruhig-fit/egym-m4-mechanics-v2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m4-mechanics-v2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m5": {
+    "image": "/exercise-media/ruhig-fit/egym-m5-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m5-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m6": {
+    "image": "/exercise-media/ruhig-fit/egym-m6-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m6-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m7": {
+    "image": "/exercise-media/ruhig-fit/egym-m7-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m7-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m8": {
+    "image": "/exercise-media/ruhig-fit/egym-m8-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m8-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m9": {
+    "image": "/exercise-media/ruhig-fit/egym-m9-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m9-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m10": {
+    "image": "/exercise-media/ruhig-fit/egym-m10-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m10-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m11": {
+    "image": "/exercise-media/ruhig-fit/egym-m11-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m11-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m12": {
+    "image": "/exercise-media/ruhig-fit/egym-m12-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m12-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m13": {
+    "image": "/exercise-media/ruhig-fit/egym-m13-mechanics-v2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m13-mechanics-v2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m14": {
+    "image": "/exercise-media/ruhig-fit/egym-m14-mechanics-v2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m14-mechanics-v2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m15": {
+    "image": "/exercise-media/ruhig-fit/egym-m15-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m15-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m16": {
+    "image": "/exercise-media/ruhig-fit/egym-m16-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m16-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m17": {
+    "image": "/exercise-media/ruhig-fit/egym-m17-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m17-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m18": {
+    "image": "/exercise-media/ruhig-fit/egym-m18-mechanics-v2-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m18-mechanics-v2-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m19": {
+    "image": "/exercise-media/ruhig-fit/egym-m19-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m19-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "egym-m20": {
+    "image": "/exercise-media/ruhig-fit/egym-m20-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/egym-m20-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-rack-pull": {
+    "image": "/exercise-media/ruhig-fit/extra-rack-pull-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-rack-pull-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-spider-curl-db": {
+    "image": "/exercise-media/ruhig-fit/extra-spider-curl-db-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-spider-curl-db-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-spider-curl-ez": {
+    "image": "/exercise-media/ruhig-fit/extra-spider-curl-ez-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-spider-curl-ez-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-zottman-curl": {
+    "image": "/exercise-media/ruhig-fit/extra-zottman-curl-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-zottman-curl-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-cable-katana": {
+    "image": "/exercise-media/ruhig-fit/extra-cable-katana-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-cable-katana-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-cable-lat-kneeling": {
+    "image": "/exercise-media/ruhig-fit/extra-cable-lat-kneeling-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-cable-lat-kneeling-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-glute-ham-raise": {
+    "image": "/exercise-media/ruhig-fit/extra-glute-ham-raise-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-glute-ham-raise-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-bb-zercher": {
+    "image": "/exercise-media/ruhig-fit/extra-bb-zercher-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-bb-zercher-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-db-suitcase": {
+    "image": "/exercise-media/ruhig-fit/extra-db-suitcase-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-db-suitcase-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-cable-lateral-lean": {
+    "image": "/exercise-media/ruhig-fit/extra-cable-lateral-lean-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-cable-lateral-lean-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-digital-cable-row": {
+    "image": "/exercise-media/ruhig-fit/extra-digital-cable-row-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-digital-cable-row-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-digital-cable-lat": {
+    "image": "/exercise-media/ruhig-fit/extra-digital-cable-lat-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-digital-cable-lat-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-digital-cable-press": {
+    "image": "/exercise-media/ruhig-fit/extra-digital-cable-press-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-digital-cable-press-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-digital-cable-curl": {
+    "image": "/exercise-media/ruhig-fit/extra-digital-cable-curl-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-digital-cable-curl-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-digital-cable-triceps": {
+    "image": "/exercise-media/ruhig-fit/extra-digital-cable-triceps-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-digital-cable-triceps-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  },
+  "extra-digital-cable-lateral": {
+    "image": "/exercise-media/ruhig-fit/extra-digital-cable-lateral-three-phases.webp",
+    "thumbnail": "/exercise-media/ruhig-fit/extra-digital-cable-lateral-thumb.webp",
+    "phases": [
+      "Ausgangsposition",
+      "Bewegung",
+      "Endposition"
+    ]
+  }
+}

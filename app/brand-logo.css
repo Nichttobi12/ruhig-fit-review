@@ -1,0 +1,9 @@
+.rf-logo{display:inline-flex;align-items:center;gap:10px;vertical-align:middle;white-space:nowrap;line-height:1;color:var(--ink);letter-spacing:normal}
+.rf-logo-symbol{display:block;width:40px;height:40px;color:var(--on-action);flex:none}
+.rf-logo-tile{fill:var(--action);stroke:var(--line);stroke-width:.6}
+.rf-logo-word{font-size:29px;font-weight:780;letter-spacing:-1.4px;line-height:1.1}
+.rf-logo-word>span{font-weight:450;color:var(--accent);letter-spacing:-1.2px;margin-left:2px}
+.brand .rf-logo{gap:9px}.brand .rf-logo-symbol{width:38px;height:38px}.brand .rf-logo-word{font-size:28px}
+.app-header-brand .rf-logo-symbol{width:32px;height:32px}.app-header-brand .rf-logo-word{font-size:25px}
+.login-page .rf-logo-login{margin-bottom:30px;gap:13px}.rf-logo-login .rf-logo-symbol{width:52px;height:52px}.rf-logo-login .rf-logo-word{font-size:38px;letter-spacing:-1.8px}
+@media(max-width:760px){.view-start .crumb .app-header-brand{display:inline-flex;align-items:center}.app-header-brand .rf-logo{gap:8px}}

@@ -1,0 +1,10 @@
+import type {Item,SetLog,State} from './model.ts';
+import {catalogExpansion} from './catalog-expansion.ts';
+import {isEgym} from './egym-catalog.ts';
+export const trainingModes=['Standard','Exzentrisch','Adaptiv','Isokinetisch','Explosiv','Max Out'] as const;
+export const fixedLoad=(mode:string)=>mode==='Standard'||mode==='Exzentrisch';
+export const modeLabel=(mode:string)=>mode==='Standard'?'Klassisch · konstantes Gewicht':mode;
+export const modeDescription=(mode:string)=>({Standard:'Gleichbleibender Widerstand.',Exzentrisch:'Beim Nachgeben kann das Gerät mehr Widerstand verwenden.',Adaptiv:'Der Widerstand wird während des Satzes an die Ermüdung angepasst.',Isokinetisch:'Der Widerstand passt sich deiner aufgebrachten Kraft an.',Explosiv:'Der Widerstand verändert sich mit der Bewegungsgeschwindigkeit.','Max Out':'Das Gerät erhöht den Widerstand schrittweise nach erfolgreichen Wiederholungen.'} as Record<string,string>)[mode]||'';
+export function setReadout(mode:string,l:Pick<SetLog,'weight'|'loadKind'|'reps'|'negative'|'duration'|'result'|'loadProfile'>){const n=(x:number)=>x.toLocaleString('de-DE',{maximumFractionDigits:2});return [mode==='Standard'&&l.loadKind==='bodyweight'?`Körpergewicht × ${l.reps} Wdh.`:fixedLoad(mode)?`${n(l.weight)} kg × ${l.reps} Wdh.`:`${l.reps} Wdh.`,mode==='Exzentrisch'?`${n(l.negative)} kg beim Nachgeben`:'',l.duration?`${n(l.duration)} s`:'',l.result||'',l.loadProfile||''].filter(Boolean).join(' · ');}
+// Repeat the member's last EGYM configuration; never take a normal machine's loads.
+export function rememberedEquipment(state:State,i:Item):Item{if(!isEgym(i.exerciseId)&&!catalogExpansion.some(e=>e.id===i.exerciseId&&e.equipment==='Digitaler Kabelzug'))return i;const previous=[...state.history].sort((a,b)=>b.start-a.start).flatMap(s=>s.items).find(x=>x.exerciseId===i.exerciseId&&x.logs.some(l=>l.kind==='Arbeit'));return previous?{...i,mode:previous.mode,machine:previous.machine,note:previous.note,negativeWeight:previous.negativeWeight}:i;}

@@ -1,0 +1,6 @@
+import {proxySupabase,supabaseEnabled} from '../../../lib/supabase/server';
+import {env} from '../../../lib/netcup-cloudflare';
+import {getChatGPTUser} from '../../chatgpt-auth';
+export async function POST(req:Request){
+if(supabaseEnabled())return proxySupabase(req,'/media');
+const auth=await getChatGPTUser();if(!auth)return Response.json({error:'Bitte anmelden'},{status:401});if(!env.BUCKET)return Response.json({error:'Medienablage ist nicht verfügbar.'},{status:503});const type=req.headers.get('Content-Type')||'';if(!['image/jpeg','image/png','image/webp'].includes(type))return Response.json({error:'Ungültiges Bildformat'},{status:400});const data=await req.arrayBuffer();if(data.byteLength>1000000||data.byteLength<8)return Response.json({error:'Bild zu groß oder ungültig'},{status:400});const bytes=new Uint8Array(data);if(type==='image/jpeg'&&(bytes[0]!==255||bytes[1]!==216)||type==='image/png'&&(bytes[0]!==137||bytes[1]!==80)||type==='image/webp'&&(bytes[0]!==82||bytes[1]!==73))return Response.json({error:'Bildinhalt passt nicht zum Format'},{status:400});const id=crypto.randomUUID();await env.BUCKET.put(auth.userId+'/'+id,data,{httpMetadata:{contentType:type}});return Response.json({url:'/api/media/'+id});}

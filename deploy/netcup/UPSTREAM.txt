@@ -1,0 +1,2 @@
+Supabase self-hosted/v0.8.3, commit bc27d2661edd09a5d0b8d76ce33da6d4071a756e.
+Only db/auth/rest/storage/functions; private nginx API gateway.

@@ -1,0 +1,2 @@
+import {serverSupabase} from '../../../lib/supabase/server';
+export async function POST(req:Request){if(req.headers.get('origin')!==process.env.APP_ORIGIN)return Response.json({error:'Ungültige Herkunft'},{status:403});const client=await serverSupabase();const {error}=await client.auth.signOut({scope:'local'});if(error)return Response.json({error:'Abmelden ist gerade nicht möglich. Bitte versuche es erneut.'},{status:503,headers:{'Cache-Control':'no-store'}});return Response.json({ok:true},{headers:{'Cache-Control':'no-store'}});}

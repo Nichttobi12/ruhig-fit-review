@@ -1,0 +1,24 @@
+worker_processes 1;
+events { worker_connections 256; }
+http {
+  map_hash_bucket_size 512;
+  access_log off;
+  error_log /dev/stderr warn;
+  client_max_body_size 6m;
+  map $http_apikey $valid_key { default 0; "@ANON_KEY@" 1; "@SERVICE_ROLE_KEY@" 1; }
+  server {
+    listen 8000;
+    if ($valid_key = 0) { return 401; }
+    proxy_set_header Host $host;
+    proxy_set_header X-Forwarded-For $http_x_forwarded_for;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_set_header X-Forwarded-Host ruhigfit.hellbyte.de;
+    proxy_connect_timeout 10s;
+    proxy_read_timeout 60s;
+    location /auth/v1/ { proxy_pass http://auth:9999/; }
+    location /rest/v1/ { proxy_pass http://rest:3000/; }
+    location /storage/v1/ { proxy_pass http://storage:5000/; }
+    location /functions/v1/fitwars-api { proxy_pass http://functions:9000/fitwars-api; }
+    location / { return 404; }
+  }
+}

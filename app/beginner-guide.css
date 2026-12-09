@@ -1,0 +1,26 @@
+.beginner-help { padding: 0; margin: 10px 0; border: 0; border-bottom: 1px solid var(--line); }
+.beginner-help > summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; list-style: none; min-height: 44px; padding: 10px 0; font-size: 13px; color: var(--accent); }
+.beginner-help > summary::-webkit-details-marker { display: none; }
+.beginner-help > summary::after { content: '+'; flex: none; font-size: 17px; }
+.beginner-help[open] > summary::after { content: '−'; }
+.beginner-help p,.beginner-help dd { font-size: 13px; line-height: 1.6; color: var(--muted); margin: 8px 0 12px; }
+.beginner-help dt { color: var(--ink); font-size: 13px; font-weight: 650; margin-top: 14px; }
+.beginner-help dl { margin: 0 0 14px; }
+.beginner-help .textbutton { min-height: 44px; font-size: 13px; }
+.beginner-help .beginner-help { padding-left: 10px; border-left: 2px solid var(--line); border-bottom: 0; }
+.beginner-introduction > h2 { margin: 6px 0 12px; }
+.beginner-introduction > .primary { display: flex; width: 100%; margin: 18px 0 12px; }
+.beginner-introduction > small { display: block; line-height: 1.5; }
+.beginner-steps { list-style: none; counter-reset: guide; padding: 0; margin: 20px 0 10px; }
+.beginner-steps > li { counter-increment: guide; position: relative; padding: 5px 0 16px 40px; }
+.beginner-steps > li::before { content: counter(guide); position: absolute; left: 0; top: 3px; display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%; background: var(--soft); color: var(--accent); font-size: 13px; }
+.beginner-steps b,.beginner-steps span { display: block; font-size: 14px; }
+.beginner-steps span { font-size: 13px; color: var(--muted); line-height: 1.5; margin-top: 4px; }
+html body .training-simple .beginner-session-help { margin: 0 0 6px; padding: 0; border: 0; }
+.beginner-session-help > summary { color: var(--accent); }
+.beginner-next { background: var(--soft); border-radius: 16px; padding: 16px; margin: 16px 0; }
+.beginner-next > b { font-size: 15px; }
+.beginner-next > p { margin: 8px 0; font-size: 13px; }
+.beginner-next > button { width: 100%; margin-top: 10px; }
+
+.planner-quick-open{width:100%;margin:0 0 12px}.planner-duration-note{padding:12px;border-radius:12px;background:var(--soft);font-size:13px!important;line-height:1.6;margin-bottom:12px!important}.planner-quick h2{font-size:23px}.planner-quick .formgrid{gap:0 12px}.planner-quick .field{margin:12px 0 0}.planner-quick .planner-footer{margin-top:16px}.planner-quick .planner-footer button{white-space:normal}.planner-quick .beginner-help{margin:10px 0 0}

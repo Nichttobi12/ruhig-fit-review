@@ -1,0 +1,2 @@
+import {Localized} from '../i18n/language';
+export function BetaAccessTerms({automatic=false,direct=false}:{automatic?:boolean,direct?:boolean}){return <Localized><p className="beta-form-privacy">{direct?'Nach der Registrierung':automatic?'Nach E-Mail-Bestätigung und Aktivierung':'Nach unserer Freigabe'} gilt dein Zugang ohne feste Laufzeit. Die Beta ist langfristig geplant. Beim Beta-Ende werden dein Beta-Konto und die zugehörigen Daten gelöscht. Eine freiwillige Übernahme in die spätere App ist geplant, aber noch nicht verfügbar. Mehr dazu in den FAQ.</p></Localized>}

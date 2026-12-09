@@ -1,0 +1,43 @@
+/* Spacious desktop layout; phone controls retain their established sizing. */
+.legal-page{max-width:960px;margin:0 auto;padding:28px clamp(20px,4vw,48px);color:var(--text);line-height:1.7}.legal-page header,.legal-page footer{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}.legal-page article{margin:48px 0}.legal-page h1{font-size:clamp(30px,5vw,46px);line-height:1.15}.legal-page h2{font-size:21px;margin-top:34px}.legal-draft{border:1px solid var(--line);background:var(--soft);padding:20px;border-radius:18px}.legal-draft p{margin-bottom:0}.legal-page a{text-decoration:underline;text-underline-offset:3px}.legal-links{display:flex;gap:20px;justify-content:center;flex-wrap:wrap;margin:16px 0;font-size:13px}.desktopfooter a{color:inherit;text-decoration:none}.desktopfooter a:hover{text-decoration:underline}
+@media(min-width:1024px){
+ .shell{max-width:none;width:100%;margin:0}.workspace{min-width:0;flex:1}.workspace>.app-screen{width:100%;max-width:1560px;margin-inline:auto;padding-inline:clamp(24px,3vw,56px)}
+ .desktop-overview{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(300px,.9fr);gap:24px;align-items:stretch}.desktop-overview>.app-launcher,.desktop-overview>.home-week-summary{margin:0}.desktop-overview>.home-templates,.desktop-overview>.home-template-disclosure{grid-column:1/-1}.desktop-overview .template-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}.desktop-overview .template-tile{display:grid;grid-template-columns:88px minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:18px;text-align:left;align-items:center;min-height:142px;padding:20px}.desktop-overview .tile-art{grid-row:1/4;width:88px;height:88px;margin:0;position:relative;overflow:hidden;border-radius:18px}.desktop-overview .tile-art .original-exercise-thumb{width:88px;height:88px;max-width:none;object-fit:contain}.desktop-overview .tile-art .tile-badge{display:none}.desktop-overview .template-tile>b,.desktop-overview .template-tile>small,.desktop-overview .tile-count{grid-column:2;margin:0}.desktop-overview .template-tile>small{line-height:1.5}
+ .overlay>.dialog{width:min(860px,calc(100vw - 80px));max-width:860px}.overlay>.dialog.is-library{width:min(1080px,calc(100vw - 80px));max-width:1080px}.original-demo{width:min(100%,460px);margin:20px auto}.original-stage{width:100%;height:auto;aspect-ratio:1}.original-exercise-thumb{object-fit:contain;flex-shrink:0}
+ .traininggrid.training-simple{max-width:1040px;margin-inline:auto}.training-simple>.focus{max-width:760px;margin-inline:auto;width:100%}.template-dialog .exercise-accordion>summary{gap:16px}.desktopfooter{max-width:1560px;width:100%;margin-inline:auto}
+}
+@media(min-width:1600px){.desktop-overview .template-cards{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* Public pages must not inherit the app main column's width limit. */
+html body main.login-page{width:100%;max-width:none;margin:0;box-sizing:border-box;min-height:100dvh;padding:32px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+html body .login-page>form,html body .login-page>.install-card{width:100%;max-width:420px;flex-shrink:0}
+html body .login-page>.demo-login{margin-top:16px;flex-shrink:0}
+html body .login-page>.legal-links{width:100%;max-width:420px;flex-shrink:0}
+@media(min-width:1024px){
+ /* One continuous canvas, including areas outside the reading column. */
+ html body .workspace{min-height:100dvh;background:radial-gradient(ellipse 85% 440px at 0 0,var(--ambient-a),transparent 85%),radial-gradient(ellipse 70% 420px at 100% 240px,var(--ambient-b),transparent 90%),var(--bg)}
+ html body .workspace>main{background:transparent;max-width:1560px;width:100%;padding-top:28px}
+ html body .workspace>.desktopfooter{box-sizing:border-box;padding:18px clamp(24px,3vw,56px);margin:0 auto;width:100%;border:0;background:transparent}
+ /* The live controls are the card; avoid a second large white frame around it. */
+ html body .traininggrid.training-simple{max-width:800px;margin-inline:auto;gap:16px}
+ html body .training-simple>.focus{background:transparent;border:0;box-shadow:none;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:16px;align-items:center}
+ html body .training-simple>.focus>*{grid-column:1/-1;min-width:0}
+ html body .training-simple>.focus>.set-status{grid-column:1;min-height:44px;align-items:center;margin:0 0 10px}
+ html body .training-simple>.focus>.live-set-count-control{grid-column:2;margin:0 0 10px;gap:8px;justify-content:flex-end}
+ html body .training-simple .active-exercise-head{margin:0 0 12px;gap:14px}
+ html body .training-simple .active-exercise-head h2{font-size:24px;line-height:1.25;margin:3px 0 5px}
+ html body .training-simple .session-progress{margin:8px 0 14px}
+ html body .training-simple .single-set-card{min-height:0;padding:18px;border:1px solid var(--line);box-shadow:var(--card-shadow)}
+ html body .training-simple .single-set-saved:empty{display:none}
+ html body .training-simple .rest-simple{display:grid;grid-template-columns:170px minmax(0,1fr);grid-template-areas:'ring caption' 'ring status' 'ring continue' 'ring other';gap:10px 24px;align-content:center;align-items:center;min-height:308px;padding:22px;box-shadow:var(--card-shadow)}
+ html body .training-simple .rest-ring{grid-area:ring;margin:0;justify-self:center}
+ html body .training-simple .rest-caption{grid-area:caption;margin:0;justify-content:flex-start;text-align:left}
+ html body .training-simple .rest-ready{grid-area:status;margin:0;text-align:left}
+ html body .training-simple .rest-simple>.logbutton{grid-area:continue;margin:0;min-height:52px}
+ html body .training-simple .rest-simple>.rest-other{grid-area:other;margin:0;min-height:44px}
+ html body .training-simple .live-visible-actions{margin-top:14px;gap:12px}
+ html body .training-simple .simple-finish{margin:8px auto 0;min-height:40px}
+ html body .training-simple>.workoutqueue{background:transparent;border:1px solid var(--line);box-shadow:none;padding:0 16px}
+ html body .training-simple .queue-disclosure>summary{min-height:50px;padding-block:12px}
+}
+@media(max-width:480px){html body main.login-page{padding:24px 18px calc(24px + env(safe-area-inset-bottom,0px))}}

@@ -1,0 +1,7 @@
+export type DraftKind='planner'|'strength'|'home'|'home-editor'|'home-preferences';
+export const draftKinds:DraftKind[]=['planner','strength','home','home-editor','home-preferences'];
+export const draftKey=(scope:string,kind:DraftKind)=>`ruhig-fit:draft:${encodeURIComponent(scope)}:${kind}`;
+export type DraftEnvelope={version:1,at:number,base:string,value:unknown};
+export function decodeDraft(raw:string|null,base?:string,now=Date.now()):DraftEnvelope|null{try{if(!raw||raw.length>1500000)return null;const d=JSON.parse(raw);if(d.version!==1||!Number.isFinite(d.at)||d.at>now+60000||now-d.at>30*86400000||typeof d.base!=='string'||(base!==undefined&&d.base!==base)||!d.value||typeof d.value!=='object')return null;return d;}catch{return null;}}
+export function safePlannerDraft<T extends {profile:any,draft:any,step:number}>(snapshot:T):T{const medical=!!snapshot.profile.pain?.length||snapshot.profile.painLevel!=='none'||!!snapshot.profile.restrictions;const profile={...snapshot.profile,pain:[],painLevel:'none',restrictions:''};delete profile.bodyWeight;return {...snapshot,profile,draft:medical?null:snapshot.draft?{...snapshot.draft,profile}:null,step:medical?Math.min(snapshot.step,3):snapshot.step};}
+export function safeHomeDraft<T extends {o:any,draft:any,view:string}>(snapshot:T):T{const medical=!!snapshot.o.injury||!!snapshot.o.exclude?.length;const {injury,cleared,exclude,...preferences}=snapshot.o;return {...snapshot,o:{...preferences,injury:false,cleared:false,exclude:[]},draft:medical?null:snapshot.draft,view:medical?'choices':snapshot.view};}

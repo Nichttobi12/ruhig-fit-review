@@ -1,0 +1,10 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import crypto from 'node:crypto';
+import {library} from '../app/model.ts';
+const media=JSON.parse(fs.readFileSync('app/exercise-media-data.json','utf8'));
+test('Every curated exercise media ID exists, has source evidence and its original frames',()=>{assert.equal(Object.keys(media).length,82);for(const [id,m]of Object.entries(media)){assert.ok(library.some(e=>e.id===id),id);assert.equal(m.license,'CC0-1.0');assert.equal(m.frames.length,3);assert.ok(m.sequence.every(n=>Number.isInteger(n)&&n>=0&&n<m.frames.length));assert.ok(fs.existsSync('public/exercise-media/flow/provenance/'+m.sourceId+'.json'));for(const [n,path]of m.frames.entries()){assert.ok(path.startsWith('/exercise-media/flow/assets/'));assert.ok(!path.includes('..'));const body=fs.readFileSync('public'+path);assert.equal(crypto.createHash('sha256').update(body).digest('hex'),m.sha256[n]);assert.ok(body.toString().includes('<svg'));assert.doesNotMatch(body.toString(),/<script|<image|<foreignObject|javascript:|onload\s*=|href\s*=/i)}}});
+test('Unmatched variants have no guessed animation and unreviewed samples are excluded',()=>{for(const id of ['gym-6-3','gym-2-0','gym-43-0','custom-unknown','gym-49-0'])assert.equal(media[id],undefined);assert.equal(media['gym-66-0'].sourceName,'cable kneeling crunch');assert.equal(media.bench.sourceName,'barbell bench press');assert.equal(media.curl.sourceName,'dumbbell biceps curl')});
+test('Artwork license and provenance limitations accompany the self-hosted assets',()=>{for(const f of ['ARTWORK-LICENSE','NOTICE.md','LICENSE'])assert.ok(fs.statSync('public/exercise-media/flow/'+f).size>100)});
+test('Each demonstration also has a real self-hosted animated GIF with a verified hash',()=>{for(const m of Object.values(media)){assert.ok(m.animation.startsWith('/exercise-media/flow/animations/'));assert.ok(!m.animation.includes('..'));const b=fs.readFileSync('public'+m.animation);assert.match(b.subarray(0,6).toString(),/^GIF8[79]a$/);assert.equal(crypto.createHash('sha256').update(b).digest('hex'),m.animationSha256)}});

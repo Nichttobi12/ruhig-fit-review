@@ -1,0 +1,14 @@
+'use client';
+import {Localized} from './i18n/language';
+
+import {useEffect,useState} from 'react';
+import {Check} from 'lucide-react';
+import {remaining,type Session} from './model';
+import {actualRest} from './training-flow';
+import {elapsedTrainingSeconds,timerText} from './training-time';
+import {restFraction} from './training-presentation';
+import {useScreenActive} from './app-chrome';
+function useVisibleClock(running:boolean){const visibleScreen=useScreenActive(),[now,setNow]=useState(Date.now);useEffect(()=>{if(!visibleScreen)return;let timer:ReturnType<typeof setTimeout>|undefined;const tick=()=>{if(timer)clearTimeout(timer);setNow(Date.now());if(running&&!document.hidden)timer=setTimeout(tick,1000-Date.now()%1000);};const visibility=()=>{if(document.hidden){if(timer)clearTimeout(timer);}else tick();};tick();document.addEventListener('visibilitychange',visibility);return()=>{if(timer)clearTimeout(timer);document.removeEventListener('visibilitychange',visibility);};},[running,visibleScreen]);return now;}
+export function TrainingClock({session}:{session:Session}){const now=useVisibleClock(!session.paused&&!session.end);return <Localized><span className="training-clock">{timerText(elapsedTrainingSeconds(session,now))}</span></Localized>;}
+export function ActualRestClock({session}:{session:Session}){const now=useVisibleClock(!!session.restPending&&!session.paused);return <Localized><>{timerText(actualRest(session,now))}</></Localized>;}
+export function RestTimer({session,buttonLabel,onContinue,otherLabel,onOther,completedLabel}:{completedLabel?:string,session:Session,buttonLabel:string,onContinue:()=>void,otherLabel?:string,onOther?:()=>void}){const now=useVisibleClock(!session.paused),left=remaining(session,now);return <Localized><div className="restfocus rest-simple" data-phase="rest" role="group" aria-label="Satzpause"><div className="rest-caption" role="status"><span className="rest-success-check"><Check size={16}/></span><span>{completedLabel||'Satz gespeichert · Deine Pause'}</span></div><div className="rest-ring" role="progressbar" aria-label="Satzpause" aria-valuemin={0} aria-valuemax={100} aria-valuenow={Math.round((1-restFraction(session,now))*100)} aria-valuetext={timerText(left)+' verbleibend'}><svg viewBox="0 0 168 168" aria-hidden="true"><circle className="rest-ring-track" cx="84" cy="84" r="73"/><circle className="rest-ring-progress" cx="84" cy="84" r="73" pathLength="1" strokeDasharray="1" strokeDashoffset={1-restFraction(session,now)} transform="rotate(-90 84 84)"/></svg><strong className="rest-digits" aria-hidden="true">{timerText(left)}</strong></div><span className="rest-ready" role="status">{left>0?'Deine Pause läuft':'Pause vorbei'}</span><button className="primary logbutton" onClick={onContinue}>{buttonLabel}</button>{onOther&&<button className="rest-other textbutton" onClick={onOther}>{otherLabel||'Andere Übung'}</button>}</div></Localized>;}

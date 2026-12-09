@@ -1,0 +1,9 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {signOutSafely} from '../app/sign-out.ts';
+function fixture(){const events:string[]=[];let dirty=false,blocked=false;return {events,setDirty:(v:boolean)=>dirty=v,setBlocked:(v:boolean)=>blocked=v,actions:{isSyncing:()=>false,isDirty:()=>dirty,isBlocked:()=>blocked,synchronize:async()=>{events.push('sync');dirty=false;},request:async()=>{events.push('request');return {ok:true};},clearLocal:()=>{events.push('clear');},redirect:()=>{events.push('redirect');}}};}
+test('Sign out first flushes unsaved sets and only clears local data after success',async()=>{const f=fixture();f.setDirty(true);await signOutSafely(f.actions);assert.deepEqual(f.events,['sync','request','clear','redirect']);});
+test('Failed synchronization keeps unsaved training and the session',async()=>{const f=fixture();f.setDirty(true);f.actions.synchronize=async()=>{f.events.push('sync');};await assert.rejects(signOutSafely(f.actions),/noch nicht abgeglichen/);assert.deepEqual(f.events,['sync']);});
+test('A conflict is visible and never discards either version',async()=>{const f=fixture();f.setBlocked(true);await assert.rejects(signOutSafely(f.actions),/Datenabgleich/);assert.deepEqual(f.events,[]);});
+test('Rejected and interrupted logout cannot clear training or fake a successful logout',async()=>{for(const network of [false,true]){const f=fixture();f.actions.request=async()=>{f.events.push('request');if(network)throw Error('offline');return {ok:false};};await assert.rejects(signOutSafely(f.actions),/Abmelden/);assert.deepEqual(f.events,['request']);}});
+test('An already running synchronization completes before the logout request',async()=>{const f=fixture();let syncing=true;f.actions.isSyncing=()=>syncing;setTimeout(()=>{syncing=false;f.events.push('sync-done');},10);await signOutSafely(f.actions);assert.deepEqual(f.events,['sync-done','request','clear','redirect']);});

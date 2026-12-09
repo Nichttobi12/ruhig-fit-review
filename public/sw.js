@@ -1,0 +1,7 @@
+const CACHE='ruhig-fit-netcup-v5';
+self.addEventListener('install',e=>{e.waitUntil((async()=>{const c=await caches.open(CACHE);const manifest=await fetch('/precache.json',{cache:'no-store'});if(manifest.ok){const {assets}=await manifest.json();await c.addAll(assets);}await c.add('/offline.html');await self.skipWaiting();})());});
+self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const key of await caches.keys())if(key.startsWith('ruhig-fit-')&&key!==CACHE)await caches.delete(key);await self.clients.claim();})()));
+self.addEventListener('fetch',e=>{const u=new URL(e.request.url);if(e.request.method!=='GET'||u.origin!==location.origin||u.pathname.startsWith('/supabase/')||u.pathname.startsWith('/api/')||u.pathname.startsWith('/auth/')||u.pathname.includes('chatgpt')||u.pathname.includes('callback')||u.searchParams.has('_rsc'))return;
+// Never cache authenticated HTML or API responses. An open training still works offline.
+if(e.request.mode==='navigate'){e.respondWith(fetch(e.request,{cache:'no-store'}).catch(()=>caches.match('/offline.html').then(r=>r||Response.error())));return;}
+if(u.pathname.startsWith('/_next/')||u.pathname.startsWith('/assets/')||u.pathname.startsWith('/exercise-media/')||u.pathname.startsWith('/icons/')||['/manifest.json','/favicon.svg','/offline.html'].includes(u.pathname))e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).then(r=>{if(r.ok){const copy=r.clone();caches.open(CACHE).then(c=>c.put(e.request,copy));}return r;})));});

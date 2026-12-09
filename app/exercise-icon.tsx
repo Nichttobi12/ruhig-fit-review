@@ -1,0 +1,69 @@
+import {Localized} from './i18n/language';
+import {exerciseIconSpec} from './exercise-icon-spec';
+import type {Exercise} from './model';
+type Pose={head:[number,number],body:string,arms:string[],legs:string,hands:[number,number][]};
+const poses:Record<string,Pose>={
+ press:{head:[42,89],body:'M57 101L115 106',arms:['M65 102L76 75L80 51','M65 102L92 77L96 51'],legs:'M115 106L139 130L137 151M113 107L122 133L118 151',hands:[[80,51],[96,51]]},
+ overhead:{head:[87,50],body:'M87 67V111',arms:['M86 70L58 67L56 30','M88 70L115 67L117 30'],legs:'M87 111L66 150M87 111L108 150',hands:[[56,30],[117,30]]},
+ squat:{head:[87,49],body:'M91 65L103 105',arms:['M91 68L63 77L70 57','M91 68L119 77L114 57'],legs:'M103 105L64 113L61 151M103 105L127 120L139 151',hands:[[70,57],[114,57]]},
+ lunge:{head:[82,39],body:'M85 56L91 99',arms:['M85 62L64 83L64 111','M87 62L110 83L113 112'],legs:'M91 99L54 105L51 148M91 99L125 137L148 145',hands:[[64,111],[113,112]]},
+ legpress:{head:[43,91],body:'M54 107L79 128',arms:['M58 109L47 132L66 137'],legs:'M79 128L102 100L126 67M78 130L114 119L139 77',hands:[[66,137]]},
+ legextension:{head:[68,43],body:'M71 60L78 105',arms:['M72 70L54 100L63 111'],legs:'M78 105L110 110L144 89M78 108L102 122L139 117',hands:[[63,111]]},
+ legcurl:{head:[49,78],body:'M61 89L113 105',arms:['M65 91L51 113L36 106'],legs:'M113 105L138 116L129 77M110 109L131 129L142 94',hands:[[36,106]]},
+ pulldown:{head:[88,66],body:'M88 82V120',arms:['M87 86L60 62L58 31','M89 86L116 62L119 31'],legs:'M88 120L113 128L128 152M88 120L65 130L56 151',hands:[[58,31],[119,31]]},
+ pullup:{head:[88,58],body:'M88 74V111',arms:['M87 78L58 52L58 25','M89 78L117 52L117 25'],legs:'M88 111L68 134L81 150M88 111L111 132L99 150',hands:[[58,25],[117,25]]},
+ row:{head:[61,48],body:'M68 64L84 110',arms:['M69 72L100 85L130 78','M72 76L103 97L133 87'],legs:'M84 110L118 118L140 148M84 111L107 132L118 152',hands:[[130,78],[133,87]]},
+ fly:{head:[88,43],body:'M88 60V112',arms:['M86 68L51 70L30 54','M90 68L125 70L146 54'],legs:'M88 112L68 149M88 112L109 149',hands:[[30,54],[146,54]]},
+ reversefly:{head:[89,51],body:'M89 69V114',arms:['M86 76L54 62L28 78','M92 76L124 62L151 78'],legs:'M89 114L66 150M89 114L113 150',hands:[[28,78],[151,78]]},
+ pullover:{head:[44,92],body:'M58 105L113 106',arms:['M65 105L49 73L21 57','M70 103L58 71L31 54'],legs:'M113 106L135 129L133 151M111 106L121 133L117 151',hands:[[21,57],[31,54]]},
+ deadlift:{head:[57,55],body:'M69 67L110 98',arms:['M72 71L75 104L73 133','M79 75L91 108L91 133'],legs:'M110 98L99 125L113 151M107 100L126 123L139 151',hands:[[73,133],[91,133]]},
+ hipthrust:{head:[38,94],body:'M53 106L103 98',arms:['M58 106L81 118L103 105'],legs:'M103 98L133 105L139 151M101 101L117 119L115 151',hands:[[103,105]]},
+ kickback:{head:[69,36],body:'M74 52L88 103',arms:['M75 62L108 73L136 61'],legs:'M88 103L72 149M88 103L119 122L151 118',hands:[[136,61]]},
+ abduction:{head:[88,40],body:'M88 57V106',arms:['M86 68L64 98','M90 68L112 98'],legs:'M88 106L49 130L30 148M88 106L127 130L147 148',hands:[[64,98],[112,98]]},
+ adduction:{head:[88,40],body:'M88 57V106',arms:['M86 68L64 98','M90 68L112 98'],legs:'M88 106L76 131L80 150M88 106L101 131L97 150',hands:[[64,98],[112,98]]},
+ calf:{head:[88,33],body:'M88 49V105',arms:['M86 60L66 82L64 111','M90 60L111 82L112 111'],legs:'M88 105L73 134L75 146L61 151M88 105L106 134L108 146L120 151',hands:[[64,111],[112,111]]},
+ tibialis:{head:[72,40],body:'M75 56L83 111',arms:['M76 67L102 92L126 85'],legs:'M83 111L71 146L53 137M83 111L108 146L126 137',hands:[[126,85]]},
+ curl:{head:[88,38],body:'M88 55V111',arms:['M86 67L60 100L54 67','M90 67L117 100L124 67'],legs:'M88 111L66 150M88 111L110 150',hands:[[54,67],[124,67]]},
+ triceps:{head:[88,38],body:'M88 55V111',arms:['M86 65L65 91L64 122','M90 65L112 91L113 122'],legs:'M88 111L66 150M88 111L110 150',hands:[[64,122],[113,122]]},
+ 'lateral-raise':{head:[88,40],body:'M88 57V112',arms:['M86 67L54 70L28 78','M90 67L122 70L150 78'],legs:'M88 112L66 151M88 112L110 151',hands:[[28,78],[150,78]]},
+ 'front-raise':{head:[67,40],body:'M71 57L79 113',arms:['M74 69L108 67L143 68','M76 74L111 79L143 79'],legs:'M79 113L62 151M79 113L104 151',hands:[[143,68],[143,79]]},
+ rotation:{head:[84,38],body:'M84 55V111',arms:['M82 66L59 94L34 85','M86 66L109 94L135 85'],legs:'M84 111L64 151M84 111L106 151',hands:[[34,85],[135,85]]},
+ shrug:{head:[88,38],body:'M88 55V111',arms:['M86 58L61 76L58 113','M90 58L116 76L119 113'],legs:'M88 111L66 150M88 111L110 150',hands:[[58,113],[119,113]]},
+ wrist:{head:[68,40],body:'M71 57L80 106',arms:['M73 69L100 106L138 101','M74 72L98 113L133 111'],legs:'M80 106L109 113L119 151M80 106L65 130L64 151',hands:[[138,101],[133,111]]},
+ crunch:{head:[50,84],body:'M63 95Q85 120 108 127',arms:['M66 96L53 69L44 75'],legs:'M108 127L130 95L151 145M108 127L118 104L133 148',hands:[[44,75]]},
+ legraise:{head:[37,128],body:'M51 139H100',arms:['M58 139L40 148L24 147'],legs:'M100 139L128 103L138 64M100 139L115 102L121 60',hands:[[24,147]]},
+ plank:{head:[43,78],body:'M58 89L111 109',arms:['M61 92L58 140L36 144'],legs:'M111 109L148 143M111 109L139 149',hands:[[36,144]]},
+ twist:{head:[79,45],body:'M83 62L102 114',arms:['M83 70L110 80L135 64','M83 71L104 89L134 74'],legs:'M102 114L60 122L39 147M102 114L135 121L148 146',hands:[[135,64],[134,74]]},
+ run:{head:[93,39],body:'M92 55L83 101',arms:['M92 65L63 82L43 64','M92 65L119 86L136 74'],legs:'M83 101L57 120L34 145M83 101L118 119L136 141',hands:[[43,64],[136,74]]},
+ cycle:{head:[73,49],body:'M76 66L93 103',arms:['M78 73L106 83L126 77'],legs:'M93 103L114 119L98 145M93 103L73 125L83 145',hands:[[126,77]]},
+ stairs:{head:[87,38],body:'M87 55V101',arms:['M87 65L60 84L48 66','M87 65L115 83L127 63'],legs:'M87 101L120 107L122 132M87 101L65 128L61 151',hands:[[48,66],[127,63]]},
+ ski:{head:[77,47],body:'M81 64L100 106',arms:['M83 69L109 87L121 113','M83 73L98 89L103 113'],legs:'M100 106L75 129L69 150M100 106L119 129L124 150',hands:[[121,113],[103,113]]},
+ jump:{head:[88,40],body:'M88 57V107',arms:['M86 67L59 53L42 27','M90 67L118 53L135 27'],legs:'M88 107L55 145M88 107L121 145',hands:[[42,27],[135,27]]},
+ birddog:{head:[38,82],body:'M52 93L110 109',arms:['M55 96L65 142','M55 96L26 102L16 88'],legs:'M110 109L124 141L143 145M110 109L139 110L160 103',hands:[[65,142],[16,88]]},
+ deadbug:{head:[37,126],body:'M51 138H103',arms:['M60 138L52 109L42 85','M61 138L84 113L94 87'],legs:'M103 138L124 105L145 106M103 138L129 132L154 149',hands:[[42,85],[94,87]]},
+ abwheel:{head:[49,71],body:'M63 82L103 112',arms:['M67 86L91 104L128 139'],legs:'M103 112L90 143L57 150',hands:[[128,139]]},
+ custom:{head:[88,40],body:'M88 57V112',arms:['M86 67L63 92L59 115','M90 67L113 92L117 115'],legs:'M88 112L66 151M88 112L110 151',hands:[[59,115],[117,115]]}
+};
+poses.hipflexion={...poses.kickback,legs:'M88 103L74 150M88 103L119 83L138 109'};
+poses.backextension={...poses.legextension,body:'M71 60L90 106',head:[65,43],arms:['M76 70L99 75L101 95'],hands:[[101,95]]};
+poses.pushup={...poses.plank,arms:['M61 92L78 117L62 145'],hands:[[62,145]]};poses.dip={...poses.custom,arms:['M86 67L61 88L62 112','M90 67L116 88L117 112'],legs:'M88 112L72 136L91 145M88 112L106 136L122 145',hands:[[62,112],[117,112]]};poses.wallsit={...poses.legextension};poses.carry={...poses.custom};poses.swing={...poses.deadlift,arms:['M72 71L106 86L134 100'],hands:[[134,100]]};poses.burpee=poses.pushup;poses['rowing-cardio']=poses.row;poses.elliptical=poses.stairs;
+export function ExerciseIcon({exercise,compact=false}:{exercise:Pick<Exercise,'name'|'pattern'|'equipment'|'muscle'>,compact?:boolean}){
+ const s=exerciseIconSpec(exercise),p={...(poses[s.family]||poses.custom)},name=exercise.name.toLowerCase(),eq=s.equipment,band=eq==='Widerstandsband',trx=eq==='Schlingentrainer',cable=eq==='Kabelzug',machine=eq==='Maschine',free=['Langhantel','SZ-Stange','Kurzhantel','Kettlebell','Trap Bar','Landmine','Multipresse'].includes(eq);
+ if(s.family==='pullover'&&s.stance!=='lying'&&!/maschine/.test(eq.toLowerCase()))Object.assign(p,{...poses.deadlift,arms:['M72 71L93 100L117 123'],hands:[[117,123]]});
+ if(s.family==='triceps'&&s.overhead)Object.assign(p,{...poses.overhead,arms:['M86 68L63 36L82 23','M90 68L111 36L96 23'],hands:[[82,23],[96,23]]});
+ if(s.family==='press'&&(machine||band||trx||/stehend/.test(name)))Object.assign(p,{...poses.legextension,arms:['M72 70L96 77L128 66','M74 76L99 89L132 79'],hands:[[128,66],[132,79]],...(band||trx?{legs:'M78 105L54 151M78 105L113 151'}:{})});
+ if(s.family==='row'&&free)Object.assign(p,{...poses.deadlift,arms:['M72 71L94 108L119 93','M79 75L102 116L129 102'],hands:[[119,93],[129,102]]});
+ if(s.family==='pullover'&&machine)Object.assign(p,{...poses.legextension,arms:['M72 70L60 39L39 36','M74 76L85 45L63 30'],hands:[[39,36],[63,30]]});
+ if(s.family==='legcurl'&&s.stance==='standing')Object.assign(p,{...poses.kickback,legs:'M88 103L74 150M88 103L116 130L135 98'});
+ if(s.family==='legraise'&&(s.stance==='hanging'||/dipständer/.test(name)))Object.assign(p,{...poses.pullup,legs:/knie/.test(name)?'M88 111L119 91L139 109M88 111L109 86L126 101':'M88 111L121 116L149 102M88 111L121 126L151 115',...(/dipständer/.test(name)?{arms:poses.dip.arms,hands:poses.dip.hands}:{})});
+ if(s.family==='pushup'&&/knien/.test(name))p.legs='M111 109L128 142L153 130';
+ if(s.family==='legcurl'&&s.stance==='seated')Object.assign(p,{...poses.legextension,legs:'M78 105L111 112L101 147M78 108L99 121L88 149'});
+ const h=p.hands[0],bench=(['press','pullover'].includes(s.family)&&!machine&&!band&&!trx&&!/stehend/.test(name))||s.family==='wrist'||(s.family==='legcurl'&&s.stance==='lying')||/brustgestützt|scott|konzentration/.test(name),front=['squat','curl','overhead','fly','reversefly','lateral-raise','triceps','shrug','custom'].includes(s.family),angle=s.angle==='incline'?-22:s.angle==='decline'?12:0;
+ return <Localized><svg className={'exercise-picture exercise-specific-icon '+(compact?'compact':'')} viewBox="0 0 180 180" role="img" aria-label={`Übungsicon: ${exercise.name}`} data-exercise-family={s.family}><title>{`${exercise.name} · ${eq}`}</title><rect width="180" height="180" rx="24" fill="var(--soft)"/><g stroke="var(--line)" fill="none" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round"><path d="M17 158H163"/>{bench&&<g transform={`rotate(${angle} 93 117)`}><path d="M35 118H133M47 118V153M122 118V153"/></g>}{(s.stance==='seated'||['pulldown','legextension','wallsit'].includes(s.family)||s.family==='row'&&(cable||machine)||s.family==='press'&&machine||s.family==='pullover'&&machine)&&<path d="M60 119H106M68 119V152M70 65V118"/>}{s.family==='legpress'&&<path d="M30 112L69 146H94M86 151L151 51M121 63L149 83"/>}{machine&&<path d="M25 151V57Q25 44 38 44H49M25 143H46"/>}{eq==='Multipresse'&&<path d="M24 150V22M150 150V22M24 22H150"/>}{(s.family==='pullup'||s.family==='legraise'&&s.stance==='hanging')&&<path d="M31 151V23H145V151"/>}{s.family==='dip'&&<path d="M42 151V110H70M108 110H139V151"/>}{s.family==='calf'&&<path d="M50 154V145H131V154"/>}{s.family==='stairs'&&<path d="M26 153H73V140H103V125H135"/>}{s.family==='cycle'&&<><circle cx="50" cy="138" r="19"/><circle cx="130" cy="138" r="19"/><path d="M50 138L83 110L96 138H50M96 138L123 91M115 85H138"/></>}{s.family==='run'&&<path d="M23 151H153L145 145H25M145 145V65H126"/>}{s.family==='rowing-cardio'&&<><path d="M43 147H145M73 136H106"/><circle cx="150" cy="122" r="14"/></>}{eq==='Rückenbank'&&<path d="M77 116L114 152M79 116H116M116 116L139 152"/>}</g>
+ {cable&&<g stroke="var(--muted)" fill="none" strokeWidth="2.5"><path d="M157 151V18H143M151 33H162M151 46H162M151 59H162"/><circle cx="153" cy={s.height==='high'?24:s.height==='low'?145:85} r="4"/><path d={`M153 ${s.height==='high'?24:s.height==='low'?145:85}L${h.join(' ')}`}/>{s.family==='fly'&&<path d={`M19 151V20M19 ${s.height==='high'?24:s.height==='low'?145:85}L${p.hands.at(-1)!.join(' ')}`}/>}</g>}
+ {band&&<path d={`M${h.join(' ')}Q130 140 148 ${s.height==='high'?20:149}`} fill="none" stroke="var(--accent)" strokeWidth="3.5" strokeDasharray="5 3"/>}{trx&&<path d={['legcurl','hipthrust','plank','legraise'].includes(s.family)?'M150 13L139 148M150 13L122 148':`M90 11L${h[0]} ${h[1]}M90 11L${p.hands.at(-1)!.join(' ')}`} fill="none" stroke="var(--accent)" strokeWidth="3"/>}
+ <g transform={['press','pullover'].includes(s.family)?`rotate(${angle} 93 105)`:undefined} stroke="var(--ink)" fill="none" strokeWidth="6" strokeLinecap="round" strokeLinejoin="round"><circle cx={p.head[0]} cy={p.head[1]} r="9" fill="var(--card)" strokeWidth="3"/><path d={p.body}/>{p.arms.map((arm,n)=><Localized><path key={n} d={arm} opacity={s.oneArm&&n===1?.22:1}/></Localized>)}<path d={p.legs}/><path d={['Quadrizeps','Beinbeuger','Gesäß','Waden','Abduktoren','Adduktoren'].includes(exercise.muscle)?p.legs:p.body} stroke="var(--accent)" strokeWidth="7" opacity=".65"/>
+ {free&&<g stroke="var(--accent)" strokeWidth="3">{eq==='Kurzhantel'?p.hands.map(([x,y],n)=>s.oneArm&&n===1?null:<Localized><g key={n}><path d={`M${x-8} ${y}h16`}/><path d={`M${x-9} ${y-5}v10M${x+9} ${y-5}v10`}/></g></Localized>):eq==='Kettlebell'?<><circle cx={h[0]} cy={h[1]+7} r="7"/><path d={`M${h[0]-4} ${h[1]+2}v-6h8v6`}/></>:<><path d={`M${h[0]-23} ${h[1]}h63`}/><path d={`M${h[0]-21} ${h[1]-7}v14M${h[0]+36} ${h[1]-7}v14`}/></>}</g>}
+ </g>{s.family==='abwheel'&&<circle cx="130" cy="143" r="10" fill="var(--card)" stroke="var(--accent)" strokeWidth="3"/>}{s.family==='rotation'&&<path d="M30 66Q14 90 34 109M31 101L34 109L24 110" fill="none" stroke="var(--accent)" strokeWidth="2.5"/>}{['abduction','adduction'].includes(s.family)&&<path d={s.family==='abduction'?'M61 122L43 122M47 118L43 122L47 126M115 122H136M132 118L136 122L132 126':'M40 130H64M60 126L64 130L60 134M137 130H113M117 126L113 130L117 134'} fill="none" stroke="var(--accent)" strokeWidth="2"/>}{front&&s.grip==='wide'&&<path d="M49 23H126" stroke="var(--accent)" strokeWidth="2"/>}
+ </svg></Localized>;
+}

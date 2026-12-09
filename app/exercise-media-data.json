@@ -1,0 +1,2052 @@
+{
+  "squat": {
+    "sourceId": "0043",
+    "sourceName": "barbell full squat",
+    "frames": [
+      "/exercise-media/flow/assets/0043/frame-00.svg",
+      "/exercise-media/flow/assets/0043/frame-01.svg",
+      "/exercise-media/flow/assets/0043/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "562582dbc40793b48009e6a9eb465c7279df6375c28842bd9d232d9edd94b125",
+      "f56e4108d3b6f273443266c326ca3101654d91aef4464de5eab38adaddd3eb8e",
+      "e865a9e71ada316d9b71a1197e52c429a2a7b4770c4d9acf89962256b9d9378d"
+    ],
+    "animation": "/exercise-media/flow/animations/0043.gif",
+    "animationSha256": "3eb8f373f6c6acbab4f1783d70cd810e5ec17fea67e072c8bcc8a9ff43073296"
+  },
+  "goblet": {
+    "sourceId": "1760",
+    "sourceName": "dumbbell goblet squat",
+    "frames": [
+      "/exercise-media/flow/assets/1760/frame-00.svg",
+      "/exercise-media/flow/assets/1760/frame-01.svg",
+      "/exercise-media/flow/assets/1760/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "de8513b800629ef1adac7e978ce0ec46f9aa344e36769693e15cc48830f3f28d",
+      "af1969527075bdf5df3d68da025fecd32491bff016ef1a6ff7ccfa47497f449d",
+      "9427c0d7c697667ea1e9207afb9c41066c94173d464cf21285162e289617fc25"
+    ],
+    "animation": "/exercise-media/flow/animations/1760.gif",
+    "animationSha256": "4595f373e855af0e997c19627c39fe2ffa69b14b5c00dd4b9ed50704302f8faf"
+  },
+  "bench": {
+    "sourceId": "0025",
+    "sourceName": "barbell bench press",
+    "frames": [
+      "/exercise-media/flow/assets/0025/frame-00.svg",
+      "/exercise-media/flow/assets/0025/frame-01.svg",
+      "/exercise-media/flow/assets/0025/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "8c5c19ecf97352e03eaab701b7d80dc660cfe7db872d4adc4c988ae6d7bb4569",
+      "9177a41dc69f36e22f560938f33919dfadb0ba3c8d4f6f600afdb513846d3cb5",
+      "743f027fd2b8bf8b3a4abc641691e6b8df47a3ed89a412b27f733f5ee49d652f"
+    ],
+    "animation": "/exercise-media/flow/animations/0025.gif",
+    "animationSha256": "b5a94547cc2ff4bf95cff46e654dc52730fcd73fe36a924dc5a75ef90ec2257d"
+  },
+  "dbbench": {
+    "sourceId": "0289",
+    "sourceName": "dumbbell bench press",
+    "frames": [
+      "/exercise-media/flow/assets/0289/frame-00.svg",
+      "/exercise-media/flow/assets/0289/frame-01.svg",
+      "/exercise-media/flow/assets/0289/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "10b9ce87577d772363222547c0c5a72021e3846692ebb8530ba6fbffb5e94656",
+      "08603c651450276ec7d69ee6b3387be3e81752776d292b1128313b817aeda7c0",
+      "2895161df43b46c8dcf40d05a195d366772a3ff11f0f45d1ace6666510db2dee"
+    ],
+    "animation": "/exercise-media/flow/animations/0289.gif",
+    "animationSha256": "91097b05184db38193af2eca41d0be4bc0e641930f3f292e28cfb11520611b29"
+  },
+  "lat": {
+    "sourceId": "0198",
+    "sourceName": "cable pulldown",
+    "frames": [
+      "/exercise-media/flow/assets/0198/frame-00.svg",
+      "/exercise-media/flow/assets/0198/frame-01.svg",
+      "/exercise-media/flow/assets/0198/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "d77a649f18b819a32a00f691a4e4ceb8fdd0872a74c4f8bf8965c13978020beb",
+      "462c00010a1e1b9f96841b464a3427e221434a117e90b371979ede03f8a85d80",
+      "aa3d840cdcbe74c83ba978dcb60a8d425eab90a510a385d19879029485f522a2"
+    ],
+    "animation": "/exercise-media/flow/animations/0198.gif",
+    "animationSha256": "add599807454fb8d0147ff1515f60ee08bb12f176c02c4ecf4fedf938d42e642"
+  },
+  "pullup": {
+    "sourceId": "0017",
+    "sourceName": "assisted pull-up",
+    "frames": [
+      "/exercise-media/flow/assets/0017/frame-00.svg",
+      "/exercise-media/flow/assets/0017/frame-01.svg",
+      "/exercise-media/flow/assets/0017/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "ea23ff0eee12fceccd2b2e1410fe1cbbac659e0d3757b3549cc93c1cf8908c81",
+      "fcfff3512aea8965049a3938c9bf171948105a69c799be82da241ff0b5491a4a",
+      "aa2ea7a7c9775c7826682d05c98e2b6724e6663b54a0885e936e0083013fa264"
+    ],
+    "animation": "/exercise-media/flow/animations/0017.gif",
+    "animationSha256": "74408bb31c79a68a9819e2ea36963bfd0fda06df966bc327e513ce6baaf84438"
+  },
+  "row": {
+    "sourceId": "0861",
+    "sourceName": "cable seated row",
+    "frames": [
+      "/exercise-media/flow/assets/0861/frame-00.svg",
+      "/exercise-media/flow/assets/0861/frame-01.svg",
+      "/exercise-media/flow/assets/0861/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "0402f6ade7c541e937200458fb8c5f98d764bc7b699a4f71d97f3de2a2b3cfb6",
+      "71837e6ef28bcc7dc3b4c3b79e067945128fa3d35f657bf95f7253a6711e9842",
+      "a1c818cca1ac11dfa5e0c590d57cf5617a87637c9a556ae7662451bdd85bb3ed"
+    ],
+    "animation": "/exercise-media/flow/animations/0861.gif",
+    "animationSha256": "364921caf23c2d71a479d7af937807b2162c0cd86d57591180c53da68b3fc058"
+  },
+  "rdl": {
+    "sourceId": "0085",
+    "sourceName": "barbell romanian deadlift",
+    "frames": [
+      "/exercise-media/flow/assets/0085/frame-00.svg",
+      "/exercise-media/flow/assets/0085/frame-01.svg",
+      "/exercise-media/flow/assets/0085/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "764fd6ce0e4ead2c02e27bdb9929e6348c6d2af3accddb4d5c95d0a852d639a7",
+      "f1b49841bd6a5598512698f8b04eb72b4b1ac82a6c7fadece19750d128c6e2bb",
+      "cb6833048ec232fc983c3615878aeafefc1bc315b3d0b037e25338d434a4d760"
+    ],
+    "animation": "/exercise-media/flow/animations/0085.gif",
+    "animationSha256": "6c06849712688d9647178b3983efe07bafaa8eee45b8d32fd81edcc238d6043f"
+  },
+  "shoulderm": {
+    "sourceId": "0603",
+    "sourceName": "lever shoulder press",
+    "frames": [
+      "/exercise-media/flow/assets/0603/frame-00.svg",
+      "/exercise-media/flow/assets/0603/frame-01.svg",
+      "/exercise-media/flow/assets/0603/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "a8d60e4f4ca29ea8f80b2d3b6fd95d4e5955acf4c7e96cd385573e9ffe55842b",
+      "0ccd2a5fc76d2d4724574e4cbcbdac1a695494ba0b80c5dc8a7314de8296a1fa",
+      "197e6b09a5c537c59db74167f5a5d2abe84e0ba854ad44119219630c8772a7bb"
+    ],
+    "animation": "/exercise-media/flow/animations/0603.gif",
+    "animationSha256": "d254a9aa12e856e71835f06fb22eb749ef42893352705e63c4104e35bcc26a91"
+  },
+  "curl": {
+    "sourceId": "0294",
+    "sourceName": "dumbbell biceps curl",
+    "frames": [
+      "/exercise-media/flow/assets/0294/frame-00.svg",
+      "/exercise-media/flow/assets/0294/frame-01.svg",
+      "/exercise-media/flow/assets/0294/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "d01703dd0110004ac93e1d07c0692f7e1d27d809d841bd786f1a542c67c65b79",
+      "a0abff391b34c9b0956ff9c4dc81c4e8d0b1dcfe00e9c5d9849fac25a7697757",
+      "ac2a0cf0606e8af50dc0510f6d6008293d97f3451dff9c83904a1d8760e5ce7e"
+    ],
+    "animation": "/exercise-media/flow/animations/0294.gif",
+    "animationSha256": "cedb075323cdb461f1aa3f54be2343e51a303ff408bddacc6a79b47befd1235e"
+  },
+  "triceps": {
+    "sourceId": "0201",
+    "sourceName": "cable pushdown",
+    "frames": [
+      "/exercise-media/flow/assets/0201/frame-00.svg",
+      "/exercise-media/flow/assets/0201/frame-01.svg",
+      "/exercise-media/flow/assets/0201/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "c5daf95d8dc7ca84c411376ba19fe88797c817cc3d4e8539d4125ccd6c8cc5e7",
+      "8a7755bef2608b7d8dc481fa81e0f47f70e06c06a8e7427d0ad2e4edb8ef771e",
+      "5204eb6249188d97f6235e96a2ce7b257e529dc8ad673ebefcc5bac8ae91b7a1"
+    ],
+    "animation": "/exercise-media/flow/animations/0201.gif",
+    "animationSha256": "a3e07e91493d03f6479f4c0f2cb7ec7abb9853d8aa71892a107debe5c9de1480"
+  },
+  "gym-0-0": {
+    "sourceId": "0047",
+    "sourceName": "barbell incline bench press",
+    "frames": [
+      "/exercise-media/flow/assets/0047/frame-00.svg",
+      "/exercise-media/flow/assets/0047/frame-01.svg",
+      "/exercise-media/flow/assets/0047/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "7fa97582a68b08aed75feaf94806725848d80d5e2c3e0ebcd49e1ed67dc0fb77",
+      "123847f7b3c8883e63063a4c217db1a11188d1fb6f069d78149e64cc205b9daf",
+      "6164612718075760124115684f5daadea96030076beb63e00e6c370aa08b2c00"
+    ],
+    "animation": "/exercise-media/flow/animations/0047.gif",
+    "animationSha256": "e229db6e99f97ace24b731cc99e8e374a2a4e3fdabcf34e63fe8fb7a82f8b8a4"
+  },
+  "gym-0-1": {
+    "sourceId": "0033",
+    "sourceName": "barbell decline bench press",
+    "frames": [
+      "/exercise-media/flow/assets/0033/frame-00.svg",
+      "/exercise-media/flow/assets/0033/frame-01.svg",
+      "/exercise-media/flow/assets/0033/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "852faec8fb902bd55e12479f2e149d06f7ef80418e792475ee9404a3a62eef83",
+      "cb08b33493972800ac41c4963a34140edb41bce4b025cf4e053a75391a8984bd",
+      "b4a14693480227e98693d8712ef13f0496a960415154f3776927d328638f79b4"
+    ],
+    "animation": "/exercise-media/flow/animations/0033.gif",
+    "animationSha256": "67cd761dfe9e56793cfa89147822523e4ae6f2eb64d5f2349dd46df63ec29ef7"
+  },
+  "gym-0-2": {
+    "sourceId": "0030",
+    "sourceName": "barbell close-grip bench press",
+    "frames": [
+      "/exercise-media/flow/assets/0030/frame-00.svg",
+      "/exercise-media/flow/assets/0030/frame-01.svg",
+      "/exercise-media/flow/assets/0030/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "6b4e9a576cf8edd85aefe8f151363599404cb5d2b9b3daf1aeb2e404f8871ed0",
+      "53ab8d04e272a7ab50a898e2880704e7c37fdc15ace0e1fa9a9abd5510b4209b",
+      "65e8dcae46450ff2ff8154c65a883cda70a67f200520c3d6c51c118a62d134b6"
+    ],
+    "animation": "/exercise-media/flow/animations/0030.gif",
+    "animationSha256": "18b07c3fa82977ef0db4aa30ec887802cded94cde0091688f1bded54f667a96f"
+  },
+  "gym-1-0": {
+    "sourceId": "0314",
+    "sourceName": "dumbbell incline bench press",
+    "frames": [
+      "/exercise-media/flow/assets/0314/frame-00.svg",
+      "/exercise-media/flow/assets/0314/frame-01.svg",
+      "/exercise-media/flow/assets/0314/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "23f20b8268cf5fc72d5569d6f49aed36f740663765f3ed2bfa2d28951559292c",
+      "fedc0035415093ec7490786ced2adf227e9408735e2b6e48091e1309b61f3297",
+      "a39d698e9e4d05814c282dd0de34b78da1ef1a171462226db44cfcaeaeaf6888"
+    ],
+    "animation": "/exercise-media/flow/animations/0314.gif",
+    "animationSha256": "044e411ebf21c531c7b9de8c9799a8109e0c92dfc2d5be0686f01aa176a8046e"
+  },
+  "gym-1-1": {
+    "sourceId": "0301",
+    "sourceName": "dumbbell decline bench press",
+    "frames": [
+      "/exercise-media/flow/assets/0301/frame-00.svg",
+      "/exercise-media/flow/assets/0301/frame-01.svg",
+      "/exercise-media/flow/assets/0301/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "91da8708ac8dcc8551fbb2c42ff3bc84834dafec538ca9398428799b05ab22dc",
+      "61e96447a7db99024a954de1d47b59545ef4459e0bcd89a50308d78621771bfe",
+      "de753d183c4beb224ffb0100302ea214a20d891358b56e85f13b5a66163a2f25"
+    ],
+    "animation": "/exercise-media/flow/animations/0301.gif",
+    "animationSha256": "846721bd59db69a916f5e5060f9f7e0b8a38f7d7f7483877bc6b03fe439b7bdf"
+  },
+  "gym-1-2": {
+    "sourceId": "0352",
+    "sourceName": "dumbbell neutral grip bench press",
+    "frames": [
+      "/exercise-media/flow/assets/0352/frame-00.svg",
+      "/exercise-media/flow/assets/0352/frame-01.svg",
+      "/exercise-media/flow/assets/0352/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "fdb93e02d79f68c4d5aef720662dbf8672a040e199479f994077f864fdfe79ef",
+      "d581255bf52b990129a85c8e6143ad5d37195b3154c1bfb87ec834478fd73c81",
+      "a2d5f86f00d453ab0d8b18b63cc5a977edbcc8c4af7ffc79b377abb54d9c4d74"
+    ],
+    "animation": "/exercise-media/flow/animations/0352.gif",
+    "animationSha256": "a38e42d558fea289905ca65f73192f54e766d4006edea55699b6c1d56e5db6c8"
+  },
+  "gym-3-0": {
+    "sourceId": "0227",
+    "sourceName": "cable standing fly",
+    "frames": [
+      "/exercise-media/flow/assets/0227/frame-00.svg",
+      "/exercise-media/flow/assets/0227/frame-01.svg",
+      "/exercise-media/flow/assets/0227/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "6e86941634a3feb7881c37d6da164e2fd0f15a0ed31b9d9feee57293b83cb2d0",
+      "2f4d44abe93af1e64381b105bbdaf27c6539cafd7ace3ea47d0a71c3502f7b7b",
+      "db91dd7629a77ba3135b6cb07c25823e1bc0c28fc7c8e092ff6372b84b498dfa"
+    ],
+    "animation": "/exercise-media/flow/animations/0227.gif",
+    "animationSha256": "f51fbf0995376c5fcb38531bd962cf47a03d1db97694f8756ebb4a6f539dba0a"
+  },
+  "gym-3-2": {
+    "sourceId": "0188",
+    "sourceName": "cable middle fly",
+    "frames": [
+      "/exercise-media/flow/assets/0188/frame-00.svg",
+      "/exercise-media/flow/assets/0188/frame-01.svg",
+      "/exercise-media/flow/assets/0188/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "a33af83b2b3813fd286005b4485e1d3b197d63ae937add73823e03c9a435bde5",
+      "11b5b98603cea204188d8db903999e4ad474f5131d6eaea957695497d236c588",
+      "4411e4386c6f2cfaaaa2a81a2bfa238360d7def9aebf517aa66550f41a287679"
+    ],
+    "animation": "/exercise-media/flow/animations/0188.gif",
+    "animationSha256": "48e4a956deec24f9950f1d63a7a0a00f35140269dae31514d862df7ffa5b2c72"
+  },
+  "gym-5-0": {
+    "sourceId": "0308",
+    "sourceName": "dumbbell fly",
+    "frames": [
+      "/exercise-media/flow/assets/0308/frame-00.svg",
+      "/exercise-media/flow/assets/0308/frame-01.svg",
+      "/exercise-media/flow/assets/0308/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "44539471b9daa8d9a9f840ce7d007fcd866babddf44663fd86de1d0db144e183",
+      "58da3c44142c54b5702cbbb8741c6d288f0600db96712441f1417d6613f65a91",
+      "0197773b028ae5394236b1fa550119e337361bf3db888916c8141fd54f10e6c3"
+    ],
+    "animation": "/exercise-media/flow/animations/0308.gif",
+    "animationSha256": "1fb52ac8f702478ead358b4170270ef594093bf8e311eb44b38a18199cc173f0"
+  },
+  "gym-5-1": {
+    "sourceId": "0319",
+    "sourceName": "dumbbell incline fly",
+    "frames": [
+      "/exercise-media/flow/assets/0319/frame-00.svg",
+      "/exercise-media/flow/assets/0319/frame-01.svg",
+      "/exercise-media/flow/assets/0319/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "e6bdc890da920a655ba92ec49774f52e9c2d0e5c06f9f3651540f92cd2ce8be5",
+      "539a1575f758815f3854b845644e67b5256aeb7f2b3e7c8520d52e522848aaae",
+      "68b7dd4d6fcd62c53ddf2082b6815d1fac27ed862fc4a6e8b5251e02287d701a"
+    ],
+    "animation": "/exercise-media/flow/animations/0319.gif",
+    "animationSha256": "464c2cced3c972d22ef8da6dc9ac5f92c0b32a791716f9c5e81fedfac4b1a41d"
+  },
+  "gym-6-0": {
+    "sourceId": "0662",
+    "sourceName": "push-up",
+    "frames": [
+      "/exercise-media/flow/assets/0662/frame-00.svg",
+      "/exercise-media/flow/assets/0662/frame-01.svg",
+      "/exercise-media/flow/assets/0662/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "9962c1c7e3c15f141edf791de1a045d54dbac7cde9a738f140cd710f342e03f2",
+      "d6dd4b47df374e42137c8fc750188e49cd5b8d266fe7ff23c9e000fa913d1290",
+      "280028a437b9b737be4dbc9b53e154aa56d8eb518f8d43525206274311f5e684"
+    ],
+    "animation": "/exercise-media/flow/animations/0662.gif",
+    "animationSha256": "6f17431d195471cb083829957c7d386ddefb53112edb194212ad02ac49096feb"
+  },
+  "gym-6-2": {
+    "sourceId": "0259",
+    "sourceName": "close-grip push-up",
+    "frames": [
+      "/exercise-media/flow/assets/0259/frame-00.svg",
+      "/exercise-media/flow/assets/0259/frame-01.svg",
+      "/exercise-media/flow/assets/0259/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "459fe6a57a1becdfaa5198b3d788479a03cdb49431dc3e71a24f4e3972148f8e",
+      "d9838e765f8cf632fb75ef243ff62e7316d71d633c79d313b919af5a09c487a2",
+      "c1b0b0ded62a833b093ae40522f40a5b046a4d3cffeb10b3dbe03a64f1c528c9"
+    ],
+    "animation": "/exercise-media/flow/animations/0259.gif",
+    "animationSha256": "3b12d08d0aec77114a064f9bc0e8a1b161a4d2ac77318c4337bbae4dca6827be"
+  },
+  "gym-8-1": {
+    "sourceId": "2616",
+    "sourceName": "cable lateral pulldown with v-bar",
+    "frames": [
+      "/exercise-media/flow/assets/2616/frame-00.svg",
+      "/exercise-media/flow/assets/2616/frame-01.svg",
+      "/exercise-media/flow/assets/2616/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "47b72676a3059f917d491c52ab5681843832bd23dbe2d9c9f0921df0a46245f7",
+      "ae7c6726fbd27a1ec57571afe293d0f4a5724bcd905c97d2b321b997e0d02b12",
+      "94486b36681f3251c9712e180aa956878123b442b8bf5633bceacff2881d70f3"
+    ],
+    "animation": "/exercise-media/flow/animations/2616.gif",
+    "animationSha256": "30328d02072f9f6bce3108f209aa44c7c264eccc04125fe56b937c320cc59ac6"
+  },
+  "gym-8-2": {
+    "sourceId": "0245",
+    "sourceName": "cable underhand pulldown",
+    "frames": [
+      "/exercise-media/flow/assets/0245/frame-00.svg",
+      "/exercise-media/flow/assets/0245/frame-01.svg",
+      "/exercise-media/flow/assets/0245/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "266e10628ff8c73ca04e093ce6af3cfed7fad817c19ff6b4defcebd069e37901",
+      "233c55df2ff65f2ba57255825859a6b322968f3f72ab2a0991afa23fa8fa800d",
+      "59a74108004c144fe4c2bd957038b10d967d49738c585fc57ada95afd92d9366"
+    ],
+    "animation": "/exercise-media/flow/animations/0245.gif",
+    "animationSha256": "b274b4d4805014d97a14b874f379ed197a20fa05cedc9cc30d32b20513725d4f"
+  },
+  "gym-8-3": {
+    "sourceId": "3563",
+    "sourceName": "cable one arm pulldown",
+    "frames": [
+      "/exercise-media/flow/assets/3563/frame-00.svg",
+      "/exercise-media/flow/assets/3563/frame-01.svg",
+      "/exercise-media/flow/assets/3563/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "dbc7533b566ad04d7e519f85df5c8f7233564b2a10925c929e41204bd99aa19c",
+      "bb823777e3612b114cd4426063e9289ef36ffe451e94a31afe45530d3f74b832",
+      "48339935645f4d425baac4c40b227607545c0170bf968e400a8aada023ae5e64"
+    ],
+    "animation": "/exercise-media/flow/animations/3563.gif",
+    "animationSha256": "2dbfdbe87f555a6c333489293566ffa9f485d91495123f452c2d93cddf524628"
+  },
+  "gym-8-4": {
+    "sourceId": "0238",
+    "sourceName": "cable straight arm pulldown",
+    "frames": [
+      "/exercise-media/flow/assets/0238/frame-00.svg",
+      "/exercise-media/flow/assets/0238/frame-01.svg",
+      "/exercise-media/flow/assets/0238/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "bda094d3c781abc76b2315412b8cb1d2e4251fd926eecec698402a76f0752ed7",
+      "92d19f8df973439a7d4291ab14fb2432b5f8aa268271f0acf0ad9e3ab082342b",
+      "ffc8b3e43c84734fecd191a25349fe242b3a0176463057a1ebd508f5a336e868"
+    ],
+    "animation": "/exercise-media/flow/animations/0238.gif",
+    "animationSha256": "598bfd5e0a5e74f529ce276145aa25287bca40e286ef367e7aea3f738700dfd8"
+  },
+  "gym-9-0": {
+    "sourceId": "0652",
+    "sourceName": "pull-up",
+    "frames": [
+      "/exercise-media/flow/assets/0652/frame-00.svg",
+      "/exercise-media/flow/assets/0652/frame-01.svg",
+      "/exercise-media/flow/assets/0652/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "86631a9ba566ac680eb014d34dd2d0c7c896a3a7baade2bb358a04b91dc2bc00",
+      "7d09c35a66ca59e17bd748d1c79bb05fe4fef7f67995d57f02c82e5998f388fb",
+      "7cb66f1b29e70783999ca7971d3fdd8aa476febf78b82d0568655dab42f237ee"
+    ],
+    "animation": "/exercise-media/flow/animations/0652.gif",
+    "animationSha256": "8c3a98cf139666d501b9978be7088bbd2acbc1465c46cc0b444322875eefad9d"
+  },
+  "gym-9-1": {
+    "sourceId": "1326",
+    "sourceName": "chin-up",
+    "frames": [
+      "/exercise-media/flow/assets/1326/frame-00.svg",
+      "/exercise-media/flow/assets/1326/frame-01.svg",
+      "/exercise-media/flow/assets/1326/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "b654654e8997c3b5611b38c02d66529af182c49b1c0724053a7d9c21f9d2e951",
+      "3635e50b19067c175931de2aabc00a5854fd86c6e54cf984a01c6c7629168443",
+      "674c9e1602b9813ba7862238ad6484e085b915ddc67715a5c0a66d5254b36abe"
+    ],
+    "animation": "/exercise-media/flow/animations/1326.gif",
+    "animationSha256": "0d072d4e26dd8b200b0a1d4bebc9ded777c7614d592a6c0353c73570074e255e"
+  },
+  "gym-11-1": {
+    "sourceId": "0180",
+    "sourceName": "cable low seated row",
+    "frames": [
+      "/exercise-media/flow/assets/0180/frame-00.svg",
+      "/exercise-media/flow/assets/0180/frame-01.svg",
+      "/exercise-media/flow/assets/0180/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "9e22cadf7951f67c75c881274d3c8fc4cf611153465bb267e1b0813125e56b25",
+      "87a9f6500b3271c779b0530ee678b4e92a9c4b7c5af0c808b9c82c8ebd56998c",
+      "6e99f47e915bb7a08261397f031c3c04be3e7e6df5fce223cf058693b99f3283"
+    ],
+    "animation": "/exercise-media/flow/animations/0180.gif",
+    "animationSha256": "969383dfd0cc100a7b1539b476e906fb5cfab9a9bd38948e243e71d7eda4463d"
+  },
+  "gym-13-1": {
+    "sourceId": "0293",
+    "sourceName": "dumbbell bent over row",
+    "frames": [
+      "/exercise-media/flow/assets/0293/frame-00.svg",
+      "/exercise-media/flow/assets/0293/frame-01.svg",
+      "/exercise-media/flow/assets/0293/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "b0b6a637937d53affaca2158022c81269d945375bb080819912d2ba5c58ddb80",
+      "f94b4a0bcfac92858ae9c6a0a6ae127893e4eb6214b8f0c428a2ac30829cacf3",
+      "8750753092822e0151aee3ad4f16183cb5f5222a70d2fb15f4f83977ca9eec97"
+    ],
+    "animation": "/exercise-media/flow/animations/0293.gif",
+    "animationSha256": "f54185b2f9872dde504ace6a85deeb267f7a2b190f08fc85fc59bd63b4df8280"
+  },
+  "gym-14-0": {
+    "sourceId": "1350",
+    "sourceName": "lever seated row",
+    "frames": [
+      "/exercise-media/flow/assets/1350/frame-00.svg",
+      "/exercise-media/flow/assets/1350/frame-01.svg",
+      "/exercise-media/flow/assets/1350/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "89e728f8e6bb999c5b4e9a4a892dd12f21d6f003a7cb522e30dcd05fddec8c35",
+      "fe123e80cfa10ade3334373f07d1df8cc97cdb0fc26cc4e5d50fb357caf6b380",
+      "3c6c1ac5c643ee80fb60a1199d94c8710633078d05cc4ab75eb98f51a01bd7ae"
+    ],
+    "animation": "/exercise-media/flow/animations/1350.gif",
+    "animationSha256": "f4cc66061b207ecf0220063e211461be1ebb7589488fce720a3e2136b4ddb4a0"
+  },
+  "gym-18-0": {
+    "sourceId": "0032",
+    "sourceName": "barbell deadlift",
+    "frames": [
+      "/exercise-media/flow/assets/0032/frame-00.svg",
+      "/exercise-media/flow/assets/0032/frame-01.svg",
+      "/exercise-media/flow/assets/0032/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "cdb7101550c2d4edd516b5f053e282b6b57412a2b227e9b1056cf963fc70b074",
+      "4d3cdc0e0e04e416c9508eb0db3f2e8bfdbd965d279757b7d6810186fc4558c3",
+      "3449e8b10288e2c204df9c538da84023d1ed255bf75d808293b22d53d0a8fd49"
+    ],
+    "animation": "/exercise-media/flow/animations/0032.gif",
+    "animationSha256": "169d0ee54a9ce16afc520f9b4eb88e0f55f947747e1491feb826ef848d60eb97"
+  },
+  "gym-18-1": {
+    "sourceId": "0117",
+    "sourceName": "barbell sumo deadlift",
+    "frames": [
+      "/exercise-media/flow/assets/0117/frame-00.svg",
+      "/exercise-media/flow/assets/0117/frame-01.svg",
+      "/exercise-media/flow/assets/0117/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "7811e13c9bee24e7597d60d5b8bec9d53f0a810768f4cbcc5b7aecbe2a02b4f9",
+      "779201de6e17e1bae5e031715590a3a2392787735673371fc86d6463e028aee1",
+      "e4f080c0ab061f5de52aa70c1f28b60c3aca2dabcc752203642c225655dc7fee"
+    ],
+    "animation": "/exercise-media/flow/animations/0117.gif",
+    "animationSha256": "84aa98bae28dfaac2599749cbb7bca3056321fe55cf87dc0bb22e739899d2380"
+  },
+  "gym-21-0": {
+    "sourceId": "2137",
+    "sourceName": "dumbbell arnold press",
+    "frames": [
+      "/exercise-media/flow/assets/2137/frame-00.svg",
+      "/exercise-media/flow/assets/2137/frame-01.svg",
+      "/exercise-media/flow/assets/2137/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "96ed0e91d56121f54d0767427a30d5bbe97e513b945fa111a7de22a3849ce365",
+      "eba2b000928c921facc42a5851375f253cde67f4681a930766b37c57beb47395",
+      "5e7fa09e5dd835516e8a4fc8f134a894ef437068a8e6d773d8e4e4cc6c69a1a2"
+    ],
+    "animation": "/exercise-media/flow/animations/2137.gif",
+    "animationSha256": "36506eca827041881fe6e55d8fdcba64bfd417e550cefd6a40af10036362727f"
+  },
+  "gym-23-0": {
+    "sourceId": "0334",
+    "sourceName": "dumbbell lateral raise",
+    "frames": [
+      "/exercise-media/flow/assets/0334/frame-00.svg",
+      "/exercise-media/flow/assets/0334/frame-01.svg",
+      "/exercise-media/flow/assets/0334/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "a1310c6f009df48176413b10a3d013f91c0a428ab95ffd87a9672d4d538994fc",
+      "986c927f3591377873eb4a45d2c85dab16c872a58c6f4f02ac490642201cfc60",
+      "6c2c2a5058c7e4b20748c5e41f21930af96956157661ed160eef5b1969e57d0e"
+    ],
+    "animation": "/exercise-media/flow/animations/0334.gif",
+    "animationSha256": "b1cc856ce42b8e8ba5d9771f6cf420fc1784ce87218cbce8e74ec799a9f3be3e"
+  },
+  "gym-23-1": {
+    "sourceId": "0396",
+    "sourceName": "dumbbell seated lateral raise",
+    "frames": [
+      "/exercise-media/flow/assets/0396/frame-00.svg",
+      "/exercise-media/flow/assets/0396/frame-01.svg",
+      "/exercise-media/flow/assets/0396/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "9bba036e1bb4f43e0d01d81c225e868d95a4e14313f87a5b05108b6d48d4127d",
+      "7073d094248ba975768c711aaa501b5eedff950f5cf4d964e6f40f9551bd3a99",
+      "e65b8ce71856a774dfd1269e1b25b8f6cf4220c54882f0c01552e82af29ba6f7"
+    ],
+    "animation": "/exercise-media/flow/animations/0396.gif",
+    "animationSha256": "beb8cc8355f3f8c901f16f16f0ac41976d9a0a6cb1518005e90a3deba926b7df"
+  },
+  "gym-24-0": {
+    "sourceId": "0192",
+    "sourceName": "cable one arm lateral raise",
+    "frames": [
+      "/exercise-media/flow/assets/0192/frame-00.svg",
+      "/exercise-media/flow/assets/0192/frame-01.svg",
+      "/exercise-media/flow/assets/0192/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "5b74276e41f37f404da4512b6baacbbc44809498f19f47837444ff7dcb52de57",
+      "b74054b24e2a87636b6c271855e373f34232792a7efb163173664e9ecd02ba63",
+      "e24a1a984cb5dadd3442f3d8cfd51cd2e91185e541700488ca6b453ba59d7b7a"
+    ],
+    "animation": "/exercise-media/flow/animations/0192.gif",
+    "animationSha256": "ece4ac0030c5ba12480f289a6ebe3192cf1df94443de0aec5ac7fe461fb461c5"
+  },
+  "gym-25-0": {
+    "sourceId": "0584",
+    "sourceName": "lever lateral raise",
+    "frames": [
+      "/exercise-media/flow/assets/0584/frame-00.svg",
+      "/exercise-media/flow/assets/0584/frame-01.svg",
+      "/exercise-media/flow/assets/0584/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "ac186e4f4b5689ab3b53de6b9154050625f99eaed76a798b5ef9b7dc5e59b90b",
+      "3994d65aea42122dbc5711979820fda5d42ef110b8734bf8e75fae9671b0b585",
+      "4f36d15dee5b1ead626e228d9386d8c5885553ab3b7acd019b15d7b473d4924a"
+    ],
+    "animation": "/exercise-media/flow/animations/0584.gif",
+    "animationSha256": "947652e7f7afc7a9663107b43968187763e5a8e8e9f33e685e73789e7a19ece5"
+  },
+  "gym-26-0": {
+    "sourceId": "0310",
+    "sourceName": "dumbbell front raise",
+    "frames": [
+      "/exercise-media/flow/assets/0310/frame-00.svg",
+      "/exercise-media/flow/assets/0310/frame-01.svg",
+      "/exercise-media/flow/assets/0310/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "5a68a037fd69bd56806cb8e30f9facc94a3f80299e32c6094d65eae25291e1b6",
+      "189aca1b01e630c2ba8b35b0664da01d9cf13c73cf0922634bf9f07439ed9ab1",
+      "3d8996ed356005d87c54fefba85b2a6aa4eba4c9c157e124e7f15bcaf4b60182"
+    ],
+    "animation": "/exercise-media/flow/animations/0310.gif",
+    "animationSha256": "5de703b18e23a4151bfa4872724cd296d76b83df2d7966a9271723d1bd0d9138"
+  },
+  "gym-29-0": {
+    "sourceId": "0380",
+    "sourceName": "dumbbell rear lateral raise",
+    "frames": [
+      "/exercise-media/flow/assets/0380/frame-00.svg",
+      "/exercise-media/flow/assets/0380/frame-01.svg",
+      "/exercise-media/flow/assets/0380/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "f26c0a6815920f5ab72f416f5f3e4192cec83aca1c20df8b21bcad2e3046d71e",
+      "b976c3457e6b64719e5815cadc1d00c7152084e85b1b4093e0eb6f660cc8cef1",
+      "bfa139a550258b5f45bc16dc6e6e8d7d7412f2ffd5d7ba77f6cf3e497a101bb8"
+    ],
+    "animation": "/exercise-media/flow/animations/0380.gif",
+    "animationSha256": "8edfedcc703d15c6ee0c0e0430d5c9ceb9a6c92a0007fb09b0eb1e6b0ee60f88"
+  },
+  "gym-30-0": {
+    "sourceId": "0602",
+    "sourceName": "lever seated reverse fly",
+    "frames": [
+      "/exercise-media/flow/assets/0602/frame-00.svg",
+      "/exercise-media/flow/assets/0602/frame-01.svg",
+      "/exercise-media/flow/assets/0602/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "09e103555248bafd3f97cfac962e8ee21dea31abd282800a253f1008dcab9889",
+      "9e3bbc98ca6b8ed4c0ea039d8413bd074980f49557c8242a21122816209ffbbf",
+      "f99371997da46db4024e38f5afcaccd54bfaad9f391758182fd92d8c15fc2908"
+    ],
+    "animation": "/exercise-media/flow/animations/0602.gif",
+    "animationSha256": "a00889ccf128db415c38f62d6fa686cb1064e8fa8b4ab10aa0687034022dece1"
+  },
+  "gym-31-0": {
+    "sourceId": "0406",
+    "sourceName": "dumbbell shrug",
+    "frames": [
+      "/exercise-media/flow/assets/0406/frame-00.svg",
+      "/exercise-media/flow/assets/0406/frame-01.svg",
+      "/exercise-media/flow/assets/0406/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "0e94c1f73cd052f9970ec74f8fb4b2debf0fea67feea88d376771d23272e15ce",
+      "b17af21adfd18082ffa8677b23448958f83969828d3fcb4e9b1b4ad6eced1f11",
+      "78b30e7d768a6abe01b9bc89ae12d0f6182469727e06694c7192090b03b16d56"
+    ],
+    "animation": "/exercise-media/flow/animations/0406.gif",
+    "animationSha256": "c417d3158d20dc7e9cdfebda81b619dfc0cc6f585c0641bf142191d515e17d67"
+  },
+  "gym-32-0": {
+    "sourceId": "0095",
+    "sourceName": "barbell shrug",
+    "frames": [
+      "/exercise-media/flow/assets/0095/frame-00.svg",
+      "/exercise-media/flow/assets/0095/frame-01.svg",
+      "/exercise-media/flow/assets/0095/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "aca76fd91af12b4936109156ba9ab22b0f7d1751e4b4ad46b2973bbd2ab6d03d",
+      "dabedd8e59634dc84b7313039c442d85c7808a70d8f9bfa6c5ff3bef562d09e0",
+      "f026bf5e56b4ca350dd91dfd021990b9963b35c708e2ad956e0fa5b5d48e41d1"
+    ],
+    "animation": "/exercise-media/flow/animations/0095.gif",
+    "animationSha256": "60b13c2e0bb21c1845207f82e4d7f002eb584f574db63c76165d537a3e503371"
+  },
+  "gym-33-0": {
+    "sourceId": "0313",
+    "sourceName": "dumbbell hammer curl",
+    "frames": [
+      "/exercise-media/flow/assets/0313/frame-00.svg",
+      "/exercise-media/flow/assets/0313/frame-01.svg",
+      "/exercise-media/flow/assets/0313/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "9963bff2c9a615e26b2523bb943f2cb5d96fe3d9c135b236d0bf2885bc1331eb",
+      "eb47037ddce1c7e77d0d1a763f67ae4b49b906a8b4ae44fe1941b601b06faeb5",
+      "c9872ad6380f5be69b3e286b16350edf318482e8530b002d37c555e735bba832"
+    ],
+    "animation": "/exercise-media/flow/animations/0313.gif",
+    "animationSha256": "a05e23577fe297e5c38c7d1505459ac01b554a2fd916f0c650f681ce0651faca"
+  },
+  "gym-33-1": {
+    "sourceId": "0318",
+    "sourceName": "dumbbell incline curl",
+    "frames": [
+      "/exercise-media/flow/assets/0318/frame-00.svg",
+      "/exercise-media/flow/assets/0318/frame-01.svg",
+      "/exercise-media/flow/assets/0318/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "96b8934bba54f1bf03d5791dca8abec6200426169ee9a27c8cd6cc367e7c95db",
+      "876a1b6d32d6480b7296f182e4985f3a7eaabd158a18be381281255da32a7ecf",
+      "0de688176cd18af5a874ae69bfa7fa2d822cc7934bfd2e0a99658d63cf272387"
+    ],
+    "animation": "/exercise-media/flow/animations/0318.gif",
+    "animationSha256": "6ec62ab4d0886587e6f60c5a15963b743e58a4788fa819aa3553bc6ddb95e527"
+  },
+  "gym-33-2": {
+    "sourceId": "0297",
+    "sourceName": "dumbbell concentration curl",
+    "frames": [
+      "/exercise-media/flow/assets/0297/frame-00.svg",
+      "/exercise-media/flow/assets/0297/frame-01.svg",
+      "/exercise-media/flow/assets/0297/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "e65a0e75f51d2d684c2165f5c446deed6887e58b9a5e39151501aab8da251bba",
+      "69368de5484da493ec88efee0fb4de0545b1a5025a298de194abfae5dd381e3a",
+      "fc240e4b94c1350774a25136775ef7aa7a936aa7df9e3ed6582e1236a2331f5a"
+    ],
+    "animation": "/exercise-media/flow/animations/0297.gif",
+    "animationSha256": "7fabf894daf20bdfc314b80f2541d0645d7df282f6a06dbd3fb9cd61b1934b44"
+  },
+  "gym-34-0": {
+    "sourceId": "0031",
+    "sourceName": "barbell curl",
+    "frames": [
+      "/exercise-media/flow/assets/0031/frame-00.svg",
+      "/exercise-media/flow/assets/0031/frame-01.svg",
+      "/exercise-media/flow/assets/0031/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "db9066554296bb40701f282f50f86cadb39d4307cd42335ee73fd7e3f372c009",
+      "59cd88632e1e20f36d51e46d69d6fb33f6373ef9df3853dc393d0731422319ec",
+      "15213f0062222c645b91f694dc071530c0aa7de7656131327a225e635215db87"
+    ],
+    "animation": "/exercise-media/flow/animations/0031.gif",
+    "animationSha256": "65a7a3c46d6946adbbb9bb837cfabd8fa3177d60cdd4d67687c1746134ed832c"
+  },
+  "gym-35-0": {
+    "sourceId": "0447",
+    "sourceName": "ez barbell curl",
+    "frames": [
+      "/exercise-media/flow/assets/0447/frame-00.svg",
+      "/exercise-media/flow/assets/0447/frame-01.svg",
+      "/exercise-media/flow/assets/0447/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "993542718f302150a1553643742f207fd28ff5dfb9290be5dae9f23c53a6dc7c",
+      "b30021649c98ddbba5778bb4eafed6ba93074ecb34812bcc5a471f22fa080efc",
+      "7fe2d423efbad574e16a0513a9d2ae676e8634427aeece00329bb6575e4708b3"
+    ],
+    "animation": "/exercise-media/flow/animations/0447.gif",
+    "animationSha256": "431226fb20125dfba39c58a2503b2afb570cce773eba92df39b00c6715c59cea"
+  },
+  "gym-36-0": {
+    "sourceId": "0868",
+    "sourceName": "cable curl",
+    "frames": [
+      "/exercise-media/flow/assets/0868/frame-00.svg",
+      "/exercise-media/flow/assets/0868/frame-01.svg",
+      "/exercise-media/flow/assets/0868/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "cc078f5851d9cd5b5766ed758d5ae6081a4d30ed026f99f21aca237eb82c3a06",
+      "5add258d2b99e43f6aadc205da2119346e37ae2217854f6c8e2060fafeba1cfb",
+      "0c98a95d11e419bc3e245e34f324c730f40f56358076c3af69f8e57b2c9dc7a3"
+    ],
+    "animation": "/exercise-media/flow/animations/0868.gif",
+    "animationSha256": "a5fedfa02ca074e093d3464bb84775fc968a7264e6c0c907cf2018f84a2d940d"
+  },
+  "gym-36-1": {
+    "sourceId": "0165",
+    "sourceName": "cable hammer curl (with rope)",
+    "frames": [
+      "/exercise-media/flow/assets/0165/frame-00.svg",
+      "/exercise-media/flow/assets/0165/frame-01.svg",
+      "/exercise-media/flow/assets/0165/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "765cdd4ba3b58dd0160ff4f27d0370769c1e4d438bf3e33b48328d6ef3ba7316",
+      "14b4bbe31dec042451a951ae45ceb5a27750a73c3bd2a105697bcdc1bc576542",
+      "27327cbe0ba2812992cd33d5b02fc53f636f6c9a546d4aa5bf8e381c256598c3"
+    ],
+    "animation": "/exercise-media/flow/animations/0165.gif",
+    "animationSha256": "7cbcf8bb9d70766c914801351a61160b42d72cb73474774ecad1d2114db5eea5"
+  },
+  "gym-37-0": {
+    "sourceId": "0592",
+    "sourceName": "lever preacher curl",
+    "frames": [
+      "/exercise-media/flow/assets/0592/frame-00.svg",
+      "/exercise-media/flow/assets/0592/frame-01.svg",
+      "/exercise-media/flow/assets/0592/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "69453ee8f4343998acae9f02102d3c923cf7a2309b3529eb83c9ece16fadf681",
+      "52ed003ecc1ccefb3b8cddd735d0af4ef0ee47759228a4f3ab1e57b18f89e7c6",
+      "225d94b055bc0ea35cc05eef8fe73cba8f4102afa446c83ecc33ec5cc1067f77"
+    ],
+    "animation": "/exercise-media/flow/animations/0592.gif",
+    "animationSha256": "ea91676382634a79db9993872d637cb5ea070f72b95c1772192b3a9dd45be3e5"
+  },
+  "gym-38-1": {
+    "sourceId": "0201",
+    "sourceName": "cable pushdown",
+    "frames": [
+      "/exercise-media/flow/assets/0201/frame-00.svg",
+      "/exercise-media/flow/assets/0201/frame-01.svg",
+      "/exercise-media/flow/assets/0201/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "c5daf95d8dc7ca84c411376ba19fe88797c817cc3d4e8539d4125ccd6c8cc5e7",
+      "8a7755bef2608b7d8dc481fa81e0f47f70e06c06a8e7427d0ad2e4edb8ef771e",
+      "5204eb6249188d97f6235e96a2ce7b257e529dc8ad673ebefcc5bac8ae91b7a1"
+    ],
+    "animation": "/exercise-media/flow/animations/0201.gif",
+    "animationSha256": "a3e07e91493d03f6479f4c0f2cb7ec7abb9853d8aa71892a107debe5c9de1480"
+  },
+  "gym-38-2": {
+    "sourceId": "0241",
+    "sourceName": "cable triceps pushdown (v-bar)",
+    "frames": [
+      "/exercise-media/flow/assets/0241/frame-00.svg",
+      "/exercise-media/flow/assets/0241/frame-01.svg",
+      "/exercise-media/flow/assets/0241/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "595f8d30481f319fda1aad6059850e715c688faaf43ea5fc02bbb4d47dafd0f2",
+      "83b282fdfa7737967b1a4e581c1d63d8016c3a2ebb169dbfaa6e1ff815a771d0",
+      "daa2cb78ee2d3082029975497e9b1944d069631cbe0d40cab232f3caa03bfef0"
+    ],
+    "animation": "/exercise-media/flow/animations/0241.gif",
+    "animationSha256": "ef31013ded88aca4c2ce06abe10de4771e1efefe6e0dfc06d350fdc1183512a9"
+  },
+  "gym-38-4": {
+    "sourceId": "0194",
+    "sourceName": "cable overhead triceps extension (rope attachment)",
+    "frames": [
+      "/exercise-media/flow/assets/0194/frame-00.svg",
+      "/exercise-media/flow/assets/0194/frame-01.svg",
+      "/exercise-media/flow/assets/0194/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "09507e17c948972ef55b2f827433617d16244cdfe38fae6d9f6bfbc9e1582d84",
+      "7c8076cdd2015c978857c4a4bc44218d24ac2287cd6178aed39c3fb8098a6ec1",
+      "6c67ff25a55bfe31e6c6284fc26da8885f46585b3e46d83685fd9ce4a2a3c2ff"
+    ],
+    "animation": "/exercise-media/flow/animations/0194.gif",
+    "animationSha256": "c87287f46dc7b55a83f0e9ac3097a393608b7d9f25538e8cdc783056e4059e84"
+  },
+  "gym-39-0": {
+    "sourceId": "2188",
+    "sourceName": "dumbbell seated triceps extension",
+    "frames": [
+      "/exercise-media/flow/assets/2188/frame-00.svg",
+      "/exercise-media/flow/assets/2188/frame-01.svg",
+      "/exercise-media/flow/assets/2188/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "1e381a2dbe5cc9606614ae7bec50fa4c72e32393a12e60f3f46d21c09e7bc06f",
+      "5ade3a6eded088ca64eec88dbb35aa49e52c0086818f53e19c9ec7c169f713f0",
+      "1714e8b06f2fc4daacd040fe24fc21aa005e8d29296d42b29922b33f197d7108"
+    ],
+    "animation": "/exercise-media/flow/animations/2188.gif",
+    "animationSha256": "d0f82c8ff73ed31d60fa101b3349772723854132b5aa0284ad341d62255f2a5d"
+  },
+  "gym-39-1": {
+    "sourceId": "0333",
+    "sourceName": "dumbbell kickback",
+    "frames": [
+      "/exercise-media/flow/assets/0333/frame-00.svg",
+      "/exercise-media/flow/assets/0333/frame-01.svg",
+      "/exercise-media/flow/assets/0333/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "87750fea5fca12037d3af6b99c6eda044bb488da81c168176faa3103c6e7a5f4",
+      "e7b9903f972f31e0b65125dd3e0379c98e2179fca711278b953cec792d8e7322",
+      "06ca4ab2df3ea0cfbf0bb9087699b664ca5b4ad95e44970eca1b6cefc5236dac"
+    ],
+    "animation": "/exercise-media/flow/animations/0333.gif",
+    "animationSha256": "7f76e2abc84b761c3e69d39cb210051a7fc266f2d1549f806303db4e316b9f86"
+  },
+  "gym-39-2": {
+    "sourceId": "0351",
+    "sourceName": "dumbbell lying triceps extension",
+    "frames": [
+      "/exercise-media/flow/assets/0351/frame-00.svg",
+      "/exercise-media/flow/assets/0351/frame-01.svg",
+      "/exercise-media/flow/assets/0351/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "f987d3e60d0f6e0b4264ed096abcd8bf7ed6a23e5675de665d62f50fe01d723f",
+      "d226c0a70cfc9db234d98248e923018bfa74fa426eed8d6e8cdae1f8f4a80a59",
+      "5c27855f1c1b55c4ca5da7daaa4e603cd97ddd82e7db587250ba0e3d382c40ab"
+    ],
+    "animation": "/exercise-media/flow/animations/0351.gif",
+    "animationSha256": "254f366f1a840fed23c0f06229740c83cf90d8f02b27611423b93bbec71a9280"
+  },
+  "gym-42-1": {
+    "sourceId": "0385",
+    "sourceName": "dumbbell reverse wrist curl",
+    "frames": [
+      "/exercise-media/flow/assets/0385/frame-00.svg",
+      "/exercise-media/flow/assets/0385/frame-01.svg",
+      "/exercise-media/flow/assets/0385/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "3cc802a7e963d6138c7ca962eee668635486ea38a7ae63e342c5eccd7840cbd4",
+      "78a1f10c54a3266aa85e468a9dba1d09d52a5deaf8c480b235931fbb44c056aa",
+      "eeefbf720fb3596963ffc142a44263c8d1adf8b5fdafe735159addbf23bf81f3"
+    ],
+    "animation": "/exercise-media/flow/animations/0385.gif",
+    "animationSha256": "e49659f969eaec48a2018f1e544b4f2b4533bfff03043ff17f18e88ec24b261a"
+  },
+  "gym-44-3": {
+    "sourceId": "0431",
+    "sourceName": "dumbbell step-up",
+    "frames": [
+      "/exercise-media/flow/assets/0431/frame-00.svg",
+      "/exercise-media/flow/assets/0431/frame-01.svg",
+      "/exercise-media/flow/assets/0431/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "0641a806c15d0c77fb932621d920e302a86b6d32aed3610982d1c800e2a4408c",
+      "58ce2796287c0859ba1409f11edbba47bb39dbf91e677bbec52d5f90f6634bad",
+      "b47c890abb5895d4ff76cdac9503e23c3b6942c16f11f58c204b2ac552595eeb"
+    ],
+    "animation": "/exercise-media/flow/animations/0431.gif",
+    "animationSha256": "0ecf95199e25861b4d33d3868d63254c5f33e8c93c8aed325b66bbd665123440"
+  },
+  "gym-45-0": {
+    "sourceId": "3281",
+    "sourceName": "smith full squat",
+    "frames": [
+      "/exercise-media/flow/assets/3281/frame-00.svg",
+      "/exercise-media/flow/assets/3281/frame-01.svg",
+      "/exercise-media/flow/assets/3281/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "b7bb13f40b85350e4b7e022816aeed5db4acc233f9808c10c203eeae49c9be65",
+      "9278f776995282494bcd1ca046235bff059c20d430937afacd0ec92f2c17613e",
+      "7e16c1f47c84a85691cbe5c04668a0423202934362b919184ac00fe9efc4f6bd"
+    ],
+    "animation": "/exercise-media/flow/animations/3281.gif",
+    "animationSha256": "391f0d707e9c24f9c8e88ff1cbf088c3e25cafcc8952971434fbef12fd2acfe8"
+  },
+  "gym-46-0": {
+    "sourceId": "0743",
+    "sourceName": "sled hack squat",
+    "frames": [
+      "/exercise-media/flow/assets/0743/frame-00.svg",
+      "/exercise-media/flow/assets/0743/frame-01.svg",
+      "/exercise-media/flow/assets/0743/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "9375a1cbdaa82e174547ae2bb7ac2b66225e990065a06eb441526c376adb6fcb",
+      "e0e6dfc03bf0193b7cae6ff7e9636dcc15be31b7e0fabfd965a5f90b39602490",
+      "b985da5fec9dd252a0397948dd6ed0d43abe7d91528063849fb2f29e61ed88db"
+    ],
+    "animation": "/exercise-media/flow/animations/0743.gif",
+    "animationSha256": "ce7c68f2ca80e79701674e108e171d1fd18a2621b1af7116300acdbb2a88f832"
+  },
+  "gym-46-3": {
+    "sourceId": "1425",
+    "sourceName": "sled 45 degrees one leg press",
+    "frames": [
+      "/exercise-media/flow/assets/1425/frame-00.svg",
+      "/exercise-media/flow/assets/1425/frame-01.svg",
+      "/exercise-media/flow/assets/1425/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "b2a6383dd458aab6c0653be49d7f18c6ce8019fdcae13e90ffcfc03260ab25f6",
+      "9cb74d20267c9c5e83f10dba6ec418fd6d2efb4986d235b1f9d78688d7de77bc",
+      "62de9eb90ba8e37fd1c74fd65e2ad8b759b6ec4871a89e36f6b166a0b5a58017"
+    ],
+    "animation": "/exercise-media/flow/animations/1425.gif",
+    "animationSha256": "4963704d3b7e2c2ec98687c707074fb2a7da91ca381f64fadeae76399bf29cec"
+  },
+  "gym-47-0": {
+    "sourceId": "0585",
+    "sourceName": "lever leg extension",
+    "frames": [
+      "/exercise-media/flow/assets/0585/frame-00.svg",
+      "/exercise-media/flow/assets/0585/frame-01.svg",
+      "/exercise-media/flow/assets/0585/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "806666fdd2d39d0a724ed94f5da82def82168e695aba8a8adf60066df396cc93",
+      "1fc57acd54dc68b066d16c0251e5ae7f7f2ea24a0c7c583e4f9a7ebe17cf6653",
+      "1b5fb24dc9b7af9fe6b0aab147ce26256d1bd86e5227c961d70bf2a8d5f873ce"
+    ],
+    "animation": "/exercise-media/flow/animations/0585.gif",
+    "animationSha256": "8a866e984d2e5350f24cd852e61ecaeebc14f3076e4e596d98acaad020c99c0e"
+  },
+  "gym-49-1": {
+    "sourceId": "0586",
+    "sourceName": "lever lying leg curl",
+    "frames": [
+      "/exercise-media/flow/assets/0586/frame-00.svg",
+      "/exercise-media/flow/assets/0586/frame-01.svg",
+      "/exercise-media/flow/assets/0586/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "6027f6b72551282dfcfa507981ae3a5195ebe86d5e326da658710864e61b323d",
+      "eaaa1cbe17919559eff60b18461d5213080e112a18254862000bbe1792952e8f",
+      "154c3e9298f8b666144cff50acfac7d285bfacad15eb0cd539ef5438c9592c2c"
+    ],
+    "animation": "/exercise-media/flow/animations/0586.gif",
+    "animationSha256": "4f975ecfd300e9630afe7f77ee29dbaeb47153c74277a08318548e8cd4e7d2e1"
+  },
+  "gym-50-0": {
+    "sourceId": "1459",
+    "sourceName": "dumbbell romanian deadlift",
+    "frames": [
+      "/exercise-media/flow/assets/1459/frame-00.svg",
+      "/exercise-media/flow/assets/1459/frame-01.svg",
+      "/exercise-media/flow/assets/1459/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "d05d0bf246836ff21a1ac75a242d91f0396bb07f001bc907cd809b03fab732eb",
+      "5da2b5e1ed61dacd1cf6f8e289d146a09fd819acb6686b017b6f7d188b2c3a9d",
+      "da90153451d2a9f6fe45652f883ac7e62d38fa85ab795ae6eca380224e67c06b"
+    ],
+    "animation": "/exercise-media/flow/animations/1459.gif",
+    "animationSha256": "50add15717018c17413cfb94b29b818de800f931b8ebd277d0e9a157d4a9e88f"
+  },
+  "gym-51-0": {
+    "sourceId": "0044",
+    "sourceName": "barbell good morning",
+    "frames": [
+      "/exercise-media/flow/assets/0044/frame-00.svg",
+      "/exercise-media/flow/assets/0044/frame-01.svg",
+      "/exercise-media/flow/assets/0044/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "d14f19619bac48cc4e505042af0d00950aba1f86229b526878ea9c6627023ddb",
+      "c80441c79358078e3904746170560a1a92c4d8a8bac7fbc7f1e6a7d00f69e3c2",
+      "80bb553db30c08aa9aad6473573c7bafd7dc5bc04929a67eebd9717cfae50568"
+    ],
+    "animation": "/exercise-media/flow/animations/0044.gif",
+    "animationSha256": "7d2f54ea552d0a7e0ff0532f13c15177719f7c3f5de47109773d34d8a1d422d9"
+  },
+  "gym-57-0": {
+    "sourceId": "0597",
+    "sourceName": "lever seated hip abduction",
+    "frames": [
+      "/exercise-media/flow/assets/0597/frame-00.svg",
+      "/exercise-media/flow/assets/0597/frame-01.svg",
+      "/exercise-media/flow/assets/0597/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "d5a21bf8b54ba7ab04312d3f7bea6c29217964d0dc71116b2d197d533d6121d5",
+      "53d96682bab90a0f264e0c0ed19ee936335117624a3fb032b4df300302c4d89b",
+      "0212abc8b3ba4ef56d08e2327e6b30cefa356159ebdd7a72c27122157286b9d5"
+    ],
+    "animation": "/exercise-media/flow/animations/0597.gif",
+    "animationSha256": "10efcaa38887b999da3ca8b780d710e9302392b6c39976bb40f2de7ac9b17fcd"
+  },
+  "gym-59-0": {
+    "sourceId": "0598",
+    "sourceName": "lever seated hip adduction",
+    "frames": [
+      "/exercise-media/flow/assets/0598/frame-00.svg",
+      "/exercise-media/flow/assets/0598/frame-01.svg",
+      "/exercise-media/flow/assets/0598/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "ff56ae08caf4429b93c80b09caa9d8d26983a044738e1f9f6babc4f00080aced",
+      "f63132a0b9d924b0a3222eb9134949f2cbdf9ceeb1ff82669051cfb44a3e3533",
+      "40754dfb9b708eedc685aca18edee46831aca4ed0b39cac1712d5c6ec6ff3d6e"
+    ],
+    "animation": "/exercise-media/flow/animations/0598.gif",
+    "animationSha256": "d2f7578c40192947a3ab7783b001df90ce11b0c42ceacb1eaf3e64ee4d9850fb"
+  },
+  "gym-61-0": {
+    "sourceId": "0605",
+    "sourceName": "lever standing calf raise",
+    "frames": [
+      "/exercise-media/flow/assets/0605/frame-00.svg",
+      "/exercise-media/flow/assets/0605/frame-01.svg",
+      "/exercise-media/flow/assets/0605/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "d825eb605c3e8f64456b2ec7a7fe20c9a77829c2637b11b5ffe88f969c79dcad",
+      "1be9423f2e4a87a7f85cfd5acdd2355a2f4364887354953db7ffe5410c3ba0a7",
+      "e7eca5b8abf6d2dacf9804a21adb6aca16c1caaabbf39f0dc087994afdd8a353"
+    ],
+    "animation": "/exercise-media/flow/animations/0605.gif",
+    "animationSha256": "0fd700a583e608b43db5d76365b9dad9b9f672f4468a8e76383c36a32e05d5f7"
+  },
+  "gym-61-1": {
+    "sourceId": "0594",
+    "sourceName": "lever seated calf raise",
+    "frames": [
+      "/exercise-media/flow/assets/0594/frame-00.svg",
+      "/exercise-media/flow/assets/0594/frame-01.svg",
+      "/exercise-media/flow/assets/0594/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "9c69815dc9cfbaf45f6b6e9d4653870a7a9ec2912bd2d43a345e5e457f998251",
+      "f977b8c824ef83df8e0b8527394da3c175e8a506eabf8aee369383ce7743ee64",
+      "9a481fb97bd9e7d732c62bf6d9c19ddd8dc8721f1a064724dd8cb1cd39763c92"
+    ],
+    "animation": "/exercise-media/flow/animations/0594.gif",
+    "animationSha256": "7022f53aa5ebb8b64092d650d7f90fe3c42b0aa9a16ffeb2ca5347710d0af276"
+  },
+  "gym-62-0": {
+    "sourceId": "0417",
+    "sourceName": "dumbbell standing calf raise",
+    "frames": [
+      "/exercise-media/flow/assets/0417/frame-00.svg",
+      "/exercise-media/flow/assets/0417/frame-01.svg",
+      "/exercise-media/flow/assets/0417/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "2655c9dc0eabe08f1a70cdb494ea0b1ca9a1ea97154a64b8646f355d148c0e5c",
+      "fef8a7c3ac7c0fee01bfbe6463583c132e002773d3b26e54c03e30fff637a277",
+      "b4eb01bf770de4581288141a2c1d842a602ce7b93598473d3d6f7913461b0f48"
+    ],
+    "animation": "/exercise-media/flow/animations/0417.gif",
+    "animationSha256": "647c47204d1791c0138b2180b72ddd4af5a52611e9a6d4f0a4a74187a26a31d5"
+  },
+  "gym-63-0": {
+    "sourceId": "0773",
+    "sourceName": "smith standing leg calf raise",
+    "frames": [
+      "/exercise-media/flow/assets/0773/frame-00.svg",
+      "/exercise-media/flow/assets/0773/frame-01.svg",
+      "/exercise-media/flow/assets/0773/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "f4525e6be2124d55d71956e911beec6e996381a63f88a39a87c96a56c21d583c",
+      "f199fea6f8a1cc2551963db9fffb9c35dd2155b93236ba7d57dfe836c7d00fcc",
+      "e74135bb604e30470f3b6241be793c32e4a3756b7c5ec3bd2fd94a8477308865"
+    ],
+    "animation": "/exercise-media/flow/animations/0773.gif",
+    "animationSha256": "68f8ffa45674cf89abe854079cb2afb7dd9ca4c1428e2298f29b64b5d10a0ec0"
+  },
+  "gym-65-0": {
+    "sourceId": "0274",
+    "sourceName": "crunch floor",
+    "frames": [
+      "/exercise-media/flow/assets/0274/frame-00.svg",
+      "/exercise-media/flow/assets/0274/frame-01.svg",
+      "/exercise-media/flow/assets/0274/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "1d2f54d15d4c5cdb47671837ce4a71c422a5833ab8a047fab01025f293b46a4a",
+      "4c09aae80d0314f9e535d2a161ded826fa7a053675230eacba7be0dac2018a54",
+      "9318a8f6aad749eb0a93c6e2744a0b728e5db54c074a257f5ee5f2d8b9f16b21"
+    ],
+    "animation": "/exercise-media/flow/animations/0274.gif",
+    "animationSha256": "699e04675c1ac4a5c8e923b78bb2086abb4f13b024ce76d0fea4324c939650fe"
+  },
+  "gym-65-2": {
+    "sourceId": "0872",
+    "sourceName": "reverse crunch",
+    "frames": [
+      "/exercise-media/flow/assets/0872/frame-00.svg",
+      "/exercise-media/flow/assets/0872/frame-01.svg",
+      "/exercise-media/flow/assets/0872/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "c678ce8a3259e3159db6d24e89c306e891bd086aa8393d5795bdb039dfcca5f4",
+      "59c67a41eb74adb3f371608349796eab24c561a39a5a40cac6c176526756ce40",
+      "9ab83df73068b1456ef919080d8bf76eacdbb59a85b631e09d6547c5561988e8"
+    ],
+    "animation": "/exercise-media/flow/animations/0872.gif",
+    "animationSha256": "abc58c81c56579baafb5b15cc62e9204e8e922af00a617bea0178039fd704134"
+  },
+  "gym-65-4": {
+    "sourceId": "0472",
+    "sourceName": "hanging leg raise",
+    "frames": [
+      "/exercise-media/flow/assets/0472/frame-00.svg",
+      "/exercise-media/flow/assets/0472/frame-01.svg",
+      "/exercise-media/flow/assets/0472/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "29101d8220057a2bf1133dfbb29cb0e23f6eb33dcfc41320b502a6f26a6765b0",
+      "8d3f3f0d1d377d813476f40d6c5b559a438d7bd550d278dfe540515edca02347",
+      "5c2ab813bd21c980461430e750fd7f2137d44bc411efcedd0e78dbe2e3d6330d"
+    ],
+    "animation": "/exercise-media/flow/animations/0472.gif",
+    "animationSha256": "65c88b734c23ed6b0e5c3a52e4488d5ba6fe4d118c39400c7099da040a03096d"
+  },
+  "gym-66-0": {
+    "sourceId": "0175",
+    "sourceName": "cable kneeling crunch",
+    "frames": [
+      "/exercise-media/flow/assets/0175/frame-00.svg",
+      "/exercise-media/flow/assets/0175/frame-01.svg",
+      "/exercise-media/flow/assets/0175/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "02898af8334afb5107da2bc02da455ed78bd4a4fb381024ff406009318c87a76",
+      "631b846ce6e104c227ab57a7df76437dba809aee7b61a10420a29053e03d4f01",
+      "bfda2e787d9c228d62006ea3455b65a9f742e8b2cafea6520f7443e0a8db07d9"
+    ],
+    "animation": "/exercise-media/flow/animations/0175.gif",
+    "animationSha256": "45de29888a66a2dd85e78b4cf7c27e563a2b1c744ebc84c86182e013d42df358"
+  },
+  "gym-67-0": {
+    "sourceId": "1452",
+    "sourceName": "lever seated crunch",
+    "frames": [
+      "/exercise-media/flow/assets/1452/frame-00.svg",
+      "/exercise-media/flow/assets/1452/frame-01.svg",
+      "/exercise-media/flow/assets/1452/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "9a02607dc646ffd9fb976036e981ae96dd15324c5dbb3ded599414e27845ed5a",
+      "068c9a3bd5e4eba27e6b217c1931abda0186ea188d2a0b54ac843a69edf16364",
+      "9b305a8683004c4fa9a3bdd751421fdcd002216cc97a64dc03cd7135d51b739e"
+    ],
+    "animation": "/exercise-media/flow/animations/1452.gif",
+    "animationSha256": "9ddcbec5cbcce93f89ab6351b7fbbe3e431004f723de70110b803b311a03976f"
+  },
+  "gym-68-4": {
+    "sourceId": "0630",
+    "sourceName": "mountain climber",
+    "frames": [
+      "/exercise-media/flow/assets/0630/frame-00.svg",
+      "/exercise-media/flow/assets/0630/frame-01.svg",
+      "/exercise-media/flow/assets/0630/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "c72a17aa607a7987b6286ad60badc24000d91d9d645e5bce5d981aeb588fd17b",
+      "e0c5f4b1947497fda53fb9dd36a82f4f6ac26f6218c31674b76aeb0bbac1a1a3",
+      "163bf36093b0204eaa6c45a6f3033f64f26429b0931bb2fb23ce6dc297c55e33"
+    ],
+    "animation": "/exercise-media/flow/animations/0630.gif",
+    "animationSha256": "13eda870a2b8ef4e5267811d52db7c4a0de6d4d011274b4967c7e8f9cd1aa4cb"
+  },
+  "gym-72-0": {
+    "sourceId": "0549",
+    "sourceName": "kettlebell swing",
+    "frames": [
+      "/exercise-media/flow/assets/0549/frame-00.svg",
+      "/exercise-media/flow/assets/0549/frame-01.svg",
+      "/exercise-media/flow/assets/0549/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "712c7830d34c93fbcecad5e15011307d3e59193ce0e1af05c8b17dd39f54d30e",
+      "54939fdbdab6db98cf7d124017fe1dc084a3ee670e8b8d988f71d08c4a6d3fd3",
+      "65954dad0d132a504d93d63d53577651389e65232329d19cace33ec50ced1ec5"
+    ],
+    "animation": "/exercise-media/flow/animations/0549.gif",
+    "animationSha256": "8697f766aba0678769a8f6b13a2c935c48ec48ec6e03bf0171dc4b840aecb8d8"
+  },
+  "gym-73-0": {
+    "sourceId": "0534",
+    "sourceName": "kettlebell goblet squat",
+    "frames": [
+      "/exercise-media/flow/assets/0534/frame-00.svg",
+      "/exercise-media/flow/assets/0534/frame-01.svg",
+      "/exercise-media/flow/assets/0534/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "05c56c3f8de00f671cddefec09be99d0d43e53269e183ea4ba38605582c9eb9e",
+      "24c72323dfbb0e148515b95fe29de98f18f0a12d644ce6e1d9b5f02558455023",
+      "c58f8994eacb65b1aa007d804ad2e3bf12a53f660820a09cc8e0a329f3e8980b"
+    ],
+    "animation": "/exercise-media/flow/animations/0534.gif",
+    "animationSha256": "9549221bfbb504d54922aba2fc0c8663b11d831859c2970af4277fec6acb3041"
+  },
+  "gym-76-0": {
+    "sourceId": "2612",
+    "sourceName": "jump rope",
+    "frames": [
+      "/exercise-media/flow/assets/2612/frame-00.svg",
+      "/exercise-media/flow/assets/2612/frame-01.svg",
+      "/exercise-media/flow/assets/2612/frame-02.svg"
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      1
+    ],
+    "frameDurationMs": 600,
+    "license": "CC0-1.0",
+    "source": "https://github.com/ozansozuozgit/flow-exercise-dataset",
+    "sha256": [
+      "0b486ede4809c7c6b56faa9178d107cefe7e359a42caf1777e30df3049764739",
+      "69c7ffd7a29aefe7d66ee5c6bea7dca7548d88f759475f6c292fb8b3b930e163",
+      "ec5b904fb634bd74f052bd5e97fc821cfb85ce703345596fa0f9d6b0fa980f9e"
+    ],
+    "animation": "/exercise-media/flow/animations/2612.gif",
+    "animationSha256": "708509bc0a7d1333c8109971437aaca48a471060da650f502c140b4c1b51b1d4"
+  }
+}

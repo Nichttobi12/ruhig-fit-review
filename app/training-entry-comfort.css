@@ -1,0 +1,49 @@
+/* Keep the next action visible, while secondary information stays out of the way. */
+.live-visible-actions{display:flex;align-items:stretch;gap:10px;margin:18px 0 4px;flex-wrap:wrap}
+.live-visible-actions>.live-add-exercise{flex:1 1 180px;min-height:50px;border:1px solid var(--accent);color:var(--accent);font-weight:700;background:var(--soft)}
+.live-visible-actions>.training-actions-trigger{flex:1 1 150px;margin:0;font-size:13px}
+.restfocus .rest-other{width:100%;min-height:48px;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--accent);font-weight:650;margin-top:10px}
+.completed-history{margin-top:10px;border:1px solid var(--line);border-radius:18px;background:var(--card);overflow:hidden}
+.completed-history>summary{display:flex;align-items:center;gap:8px;min-height:50px;padding:12px 16px;cursor:pointer;list-style:none;font-size:13px;font-weight:650;color:var(--ink)}
+.completed-history>summary::-webkit-details-marker{display:none}
+.completed-history>summary>span{margin-left:auto;color:var(--muted);font-size:12px}
+.completed-history[open]>summary>svg{transform:rotate(180deg)}
+.completed-history .completed-training-row{display:flex;align-items:center;gap:12px;width:100%;padding:15px 16px;min-height:76px;background:var(--card);border-top:1px solid var(--line);color:var(--ink);text-align:left}
+.completed-history .completed-training-row>span:nth-child(2){flex:1;min-width:0}
+.completed-history .completed-training-row>svg{flex:none}
+.history-delete{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px}.history-delete>small{font-size:12px;color:var(--muted)}
+.manual-entry-intro>.secondary{width:100%;min-height:48px;margin:0;border-color:var(--accent);color:var(--accent);font-size:14px;font-weight:650}
+.manual-entry-exercise>header{margin:0;min-height:56px}
+.manual-entry-exercise.is-expanded>header{margin-bottom:12px}
+.manual-exercise-toggle{flex:1;min-width:0;display:flex;align-items:center;gap:8px;min-height:48px;text-align:left;color:var(--ink)}
+.manual-exercise-toggle>span{flex:1;min-width:0}.manual-exercise-toggle b{display:block;font-size:15px;line-height:1.4;overflow-wrap:anywhere}
+.manual-exercise-toggle>svg{flex:none}.manual-exercise-toggle[aria-expanded=true]>svg{transform:rotate(180deg)}
+.manual-entry-exercise header .exercise-picture.compact{width:48px!important;height:48px!important;min-width:48px!important;max-width:48px!important;flex:0 0 48px!important;object-fit:contain!important}
+.manual-exercise-done{display:grid;gap:8px;margin-top:10px}.manual-exercise-done>button{width:100%;min-height:48px;font-size:13px;padding:10px;white-space:normal}
+.manual-pause-options{margin:10px 0}.manual-pause-options>summary{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px;font-size:12px;color:var(--muted);cursor:pointer}.manual-pause-options>summary>small{font-size:11px}
+.manual-dialog .manual-set-check{min-height:44px}.manual-dialog .manual-add-set{min-height:48px;border:1px dashed var(--line);border-radius:12px;margin-top:10px;font-size:13px}
+.manual-entry-exercise.is-collapsed{background:var(--card)}
+@media(prefers-reduced-motion:no-preference){.manual-exercise-content{animation:entry-reveal .18s ease-out}.manual-exercise-toggle>svg,.completed-history>summary>svg{transition:transform .18s ease} @keyframes entry-reveal{from{opacity:.4;transform:translateY(3px)}to{opacity:1;transform:none}}}
+
+.te-delete-confirm{border:1px solid var(--line);border-radius:16px;padding:16px;margin-top:12px;background:var(--card)}.te-delete-confirm p{font-size:13px;color:var(--muted)}.te-delete-confirm>div{display:flex;gap:8px;flex-wrap:wrap}.te-delete-confirm button{min-height:48px;padding:10px 16px}
+
+/* An empty undo placeholder must not leave a hole between the rest and actions. */
+html body .training-simple .set-undo-slot{min-height:0;margin:8px 0 0}
+html body .training-simple .live-visible-actions{margin:10px 0 0;gap:8px}
+html body .training-simple .live-visible-actions>.training-actions-trigger{width:auto;margin:0;flex:1;min-height:46px}
+html body .training-simple .rest-simple>.rest-other{min-height:46px;text-align:center;justify-content:center;margin:0}
+/* Statistics: one clear level of information per view. */
+.organized-stats .stats-main-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));padding:5px;background:var(--soft);border-radius:16px;margin:10px 0 18px;gap:4px}
+.organized-stats .stats-main-tabs>button{min-height:46px;padding:8px 4px;border-radius:12px;font-size:14px;font-weight:650;border:0;background:transparent;color:var(--muted)}
+.organized-stats .stats-main-tabs>button[aria-pressed=true]{background:var(--card);color:var(--accent);box-shadow:0 2px 7px #12264112}
+.stats-latest-training{padding:18px;margin:16px 0}.stats-latest-training>.eyebrow{font-size:10px;color:var(--muted)}
+.stats-latest-open{display:flex;align-items:center;gap:12px;width:100%;text-align:left;color:var(--ink);padding:10px 0;min-height:52px}
+.stats-latest-open>span{flex:1;min-width:0}.stats-latest-open b{display:block;font-size:19px;overflow-wrap:anywhere;line-height:1.3}.stats-latest-open small{display:block;color:var(--muted);font-size:12px;line-height:1.6;margin-top:5px}
+.stats-latest-values{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:10px 0 14px;gap:8px}.stats-latest-values>span{display:flex;flex-direction:column;gap:4px;font-size:12px;color:var(--muted);padding:10px;background:var(--soft);border-radius:12px}.stats-latest-values b{font-size:23px;color:var(--ink);font-variant-numeric:tabular-nums}
+.stats-latest-training>.secondary{width:100%;display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px}
+.stats-previous-training{padding:0 0 12px;font-size:12px;color:var(--muted)}.stats-previous-training>span{display:block;line-height:1.5}.stats-previous-training>button{display:flex;align-items:center;gap:6px;color:var(--accent);min-height:44px;font-size:13px}
+.stats-progress-highlights{margin:15px 0}.stats-progress-highlights h4{font-size:14px;margin:0 0 8px}.stats-progress-highlights .progress-highlight{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 10px;min-height:76px;padding:13px 12px;margin:8px 0;background:var(--soft);border:1px solid var(--line);border-radius:14px;width:100%;text-align:left}
+.stats-progress-highlights .progress-highlight>span{min-width:0}.stats-progress-highlights .progress-highlight b{font-size:14px;overflow-wrap:anywhere}.stats-progress-highlights .progress-highlight small{font-size:12px;margin-top:5px;display:block;color:var(--muted);line-height:1.5}.stats-progress-highlights .progress-highlight>strong{grid-column:1;font-size:13px;color:var(--accent)}.stats-progress-highlights .progress-highlight>svg{grid-column:2;grid-row:1/3;align-self:center}
+.organized-stats .trend-detail{flex-wrap:wrap}.organized-stats .trend-detail>.textbutton{display:flex;align-items:center;gap:5px;min-height:44px;padding:4px 0;width:100%;font-size:13px}
+@media(max-width:600px){.organized-stats .stats-heading>div{flex:1 1 140px}.organized-stats .stats-heading>label{flex:1 1 195px}.organized-stats .stats-heading select{padding:10px 23px 10px 10px;min-width:0;font-size:16px}}
+@media(max-width:380px){.organized-stats .stats-heading>div,.organized-stats .stats-heading>label{flex:none}.organized-stats .stats-heading>label{width:100%}}

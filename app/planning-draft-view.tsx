@@ -1,0 +1,25 @@
+'use client';
+import {useEffect,useLayoutEffect,useRef,useState} from 'react';
+import {ArrowRight,RotateCcw} from 'lucide-react';
+import {Localized} from './i18n/language';
+import {decodeDraft,draftKey,draftKinds,type DraftKind} from './planning-drafts';
+const signal=()=>window.dispatchEvent(new Event('ruhigfit:drafts'));
+export function usePlanningDraft<T>({scope,kind,base,value,restore,parse,clean=(v:T)=>v,enabled=true,skipRestore=false}:{scope:string,kind:DraftKind,base:string,value:T,restore:(v:T)=>void,parse:(v:unknown)=>T,clean?:(v:T)=>T,enabled?:boolean,skipRestore?:boolean}){
+ const [ready,setReady]=useState(false),[status,setStatus]=useState<'none'|'saved'|'error'|'stale'>('none');
+ const baseline=useRef(JSON.stringify(clean(value))),last=useRef(''),cleared=useRef<string|null>(null),latest=useRef({value,restore,parse,clean,enabled});latest.current={value,restore,parse,clean,enabled};
+ const key=draftKey(scope,kind);
+ useLayoutEffect(()=>{if(!latest.current.enabled||skipRestore){setReady(true);return;}try{const raw=localStorage.getItem(key),d=decodeDraft(raw,base);if(d){const v=latest.current.parse(d.value);latest.current.restore(v);last.current=JSON.stringify(v);setStatus('saved');}else if(raw){if(decodeDraft(raw))setStatus('stale');else{localStorage.removeItem(key);signal();}}}catch{setStatus('error');}setReady(true);},[key]);
+ const serialized=JSON.stringify(clean(value));
+ useLayoutEffect(()=>{if(!ready||cleared.current===serialized||!enabled||serialized===last.current||serialized===baseline.current&&!last.current)return;try{const valid=latest.current.parse(JSON.parse(serialized));const encoded=JSON.stringify({version:1,at:Date.now(),base,value:valid});if(encoded.length>1500000)throw Error('Draft too large');localStorage.setItem(key,encoded);last.current=serialized;setStatus('saved');signal();}catch{setStatus('error');}},[ready,serialized,key,enabled,base]);
+ useEffect(()=>{if(status!=='error'||serialized===baseline.current)return;const guard=(event:Event)=>{event.preventDefault();};window.addEventListener('ruhigfit:close-planning',guard);return()=>window.removeEventListener('ruhigfit:close-planning',guard);},[status,serialized]);
+ function clear(){try{localStorage.removeItem(key);cleared.current=serialized;last.current='';setStatus('none');signal();return true;}catch{setStatus('error');return false;}}
+ return {status,clear};
+}
+export function DraftStatus({status,medical=false}:{status:string,medical?:boolean}){return <Localized>{status==='error'?<p className="draft-status draft-error" role="alert">Entwurf konnte nicht gesichert werden. Lass diese Ansicht geöffnet und prüfe den Gerätespeicher.</p>:status==='stale'?<p className="draft-status">Ein älterer Entwurf passt nicht mehr zum aktuellen Planstand. Deine gespeicherten Pläne bleiben erhalten.</p>:status==='saved'?<p className="draft-status" role="status">Entwurf auf diesem Gerät gespeichert · noch kein fertiger Plan.</p>:null}{medical&&<p className="draft-status">Belastungseinschränkungen gelten nur für diese Planung. Bitte beim nächsten Öffnen erneut prüfen.</p>}</Localized>;}
+const names:Record<string,string>={planner:'Persönlicher Trainingsplan',strength:'Krafttrainingsplan',home:'Plan für zu Hause'};
+export function PlanningDrafts({scope,resume}:{scope:string,resume:(kind:DraftKind)=>void}){
+ const [kinds,setKinds]=useState<DraftKind[]>([]),[undo,setUndo]=useState<{kind:DraftKind,rows:[string,string][]}|null>(null);
+ useEffect(()=>{const update=()=>{try{const available=new Set(draftKinds.filter(k=>{const key=draftKey(scope,k),raw=localStorage.getItem(key);if(decodeDraft(raw))return true;if(raw)localStorage.removeItem(key);return false;}));setKinds((['planner','strength','home'] as DraftKind[]).filter(k=>available.has(k)||k==='home'&&(available.has('home-editor')||available.has('home-preferences'))));}catch{setKinds([]);}};update();window.addEventListener('ruhigfit:drafts',update);window.addEventListener('storage',update);return()=>{window.removeEventListener('ruhigfit:drafts',update);window.removeEventListener('storage',update);};},[scope]);
+ if(!kinds.length&&!undo)return null;
+ return <Localized><section className="planning-drafts"><div><b>Deine Entwürfe</b><small>Nur auf diesem Gerät · getrennt von deinen gespeicherten Plänen</small></div>{kinds.map(kind=><Localized key={kind}><div className="draft-resume"><span>{names[kind]}</span><button className="textbutton" onClick={()=>resume(kind)}>Weiterbearbeiten <ArrowRight size={15}/></button><button className="textbutton" onClick={()=>{try{const keys=kind==='home'?draftKinds.filter(k=>k.startsWith('home')):[kind],rows=keys.flatMap(k=>{const key=draftKey(scope,k),raw=localStorage.getItem(key);return raw?[[key,raw] as [string,string]]:[];});rows.forEach(([key])=>localStorage.removeItem(key));setUndo({kind,rows});signal();}catch{}}}>Verwerfen</button></div></Localized>)}{undo&&<button className="textbutton" onClick={()=>{try{undo.rows.forEach(([key,raw])=>localStorage.setItem(key,raw));setUndo(null);signal();}catch{}}}><RotateCcw size={15}/>Verwerfen rückgängig</button>}</section></Localized>;
+}

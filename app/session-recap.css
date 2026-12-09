@@ -1,0 +1,76 @@
+.session-recap{min-width:0;color:var(--ink)}
+.session-recap .recap-section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:18px 0 12px}
+.session-recap .recap-section-heading h3{font-size:17px;line-height:1.3;margin:0}
+.recap-section-heading>span{font-size:12px;color:var(--muted);flex:none}
+.recap-muscles{padding:16px;border:1px solid var(--line);border-radius:22px;background:var(--card);margin:14px 0 24px}
+.recap-muscles .recap-section-heading{margin-top:0}
+.muscle-body-pair{display:flex;justify-content:center;gap:20px;padding:6px 0 14px}
+.muscle-body-pair figure{width:42%;max-width:155px;margin:0;text-align:center}
+.muscle-body-pair svg{display:block;width:100%;height:auto;max-height:275px}
+.body-silhouette{fill:var(--soft);stroke:var(--line);stroke-width:1.1}
+.body-muscle path{stroke:var(--card);stroke-width:1;stroke-linejoin:round}
+.body-muscle.is-idle{fill:var(--line);opacity:.65}
+.body-muscle.is-primary{fill:var(--accent)}
+.body-muscle.is-secondary{fill:var(--mint,#368577)}
+.muscle-body-pair figcaption{font-size:11px;color:var(--muted);margin-top:5px}
+.muscle-role-list{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.muscle-role-list>div{min-width:0}
+.muscle-role-list b{display:flex;align-items:center;gap:6px;font-size:12px;margin-bottom:8px}
+.muscle-role-list>div>div{display:flex;gap:5px;flex-wrap:wrap}
+.muscle-role-list span{padding:5px 8px;border-radius:9px;background:var(--soft);font-size:12px;line-height:1.3}
+.muscle-role-list small,.muscle-map-note{color:var(--muted);font-size:11px;line-height:1.5}
+.muscle-map-note{display:block;margin-top:12px}
+.muscle-dot{display:inline-block;width:8px;height:8px;flex:none;border-radius:50%}
+.muscle-dot.is-primary{background:var(--accent)}.muscle-dot.is-secondary{background:var(--mint,#368577)}
+.recap-session-facts{display:flex;gap:12px;flex-wrap:wrap;font-size:12px;color:var(--muted);margin-bottom:12px}
+.recap-session-facts>span{display:flex;align-items:center;gap:5px}
+.session-recap .recap-exercises{display:grid;gap:10px}
+.session-recap .recap-exercise{padding:0;margin:0;border-radius:20px;overflow:hidden;background:var(--card);box-shadow:var(--card-shadow)}
+.session-recap .recap-exercise>summary{display:flex;align-items:center;gap:12px;padding:12px;min-width:0;list-style:none}
+.session-recap .recap-exercise>summary>.exercise-picture,.recap-custom-picture{width:64px!important;height:64px!important;min-width:64px!important;max-width:64px!important;max-height:64px!important;flex:0 0 64px!important;display:block;object-fit:contain!important;object-position:center;border-radius:14px;background:var(--soft);margin:0;padding:0;align-self:center}
+.recap-custom-picture{display:flex;align-items:center;justify-content:center;color:var(--accent)}
+.session-recap .recap-exercise-name{min-width:0;flex:1}
+.session-recap .recap-exercise-name b{display:block;font-size:14px;line-height:1.4;overflow-wrap:anywhere}
+.session-recap .recap-exercise-name small{font-size:12px;line-height:1.4;margin-top:4px}
+.session-recap .recap-chevron{flex:0 0 19px;transition:transform .18s ease}
+.recap-exercise-content{padding:0 12px 12px}
+.recap-variant{display:flex;gap:6px;font-size:11px;color:var(--muted);padding:0 0 8px}
+.recap-variant span{background:var(--soft);border-radius:8px;padding:4px 7px}
+.recap-set-cards{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+.recap-set-cards>li{display:flex;align-items:center;gap:10px;padding:10px 12px;background:var(--soft);border-radius:13px;min-width:0}
+.recap-set-index{display:grid;place-items:center;flex:0 0 28px;height:28px;border-radius:50%;background:var(--card);color:var(--muted);font-size:12px;font-weight:700}
+.recap-set-cards li>div{min-width:0;flex:1}
+.recap-set-cards strong{font-size:16px;line-height:1.4;font-variant-numeric:tabular-nums}
+.session-recap .recap-set-cards strong small{display:inline;font-size:12px;font-weight:500}
+.recap-set-cards li>div>span{display:block;color:var(--muted);font-size:12px;line-height:1.5;overflow-wrap:anywhere}
+.session-recap .recap-coach{margin-top:12px}
+.recap-coach-card{padding:12px;border:1px solid var(--line);border-radius:15px}
+.recap-coach-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.recap-coach-heading>span{display:flex;align-items:center;gap:5px;font-size:12px;color:var(--muted)}
+.recap-coach-heading>b{font-size:12px;color:var(--accent)}
+.recap-comparison{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px;font-size:12px;color:var(--muted);margin:12px 0;line-height:1.5}
+.recap-comparison>b{font-size:18px;color:var(--ink)}
+.recap-next{padding:10px;border-radius:12px;background:var(--soft)}
+.recap-next>small{font-size:11px;margin:0 0 6px!important}
+.recap-next>div{display:flex;flex-wrap:wrap;gap:6px 12px}
+.recap-next b{font-size:13px!important}
+.recap-coach-details{margin-top:6px;font-size:12px;color:var(--muted)}
+.recap-coach-details>summary{display:flex;justify-content:space-between;align-items:center;min-height:44px;list-style:none;cursor:pointer;font-weight:600;font-size:12px}
+.recap-coach-details>summary::-webkit-details-marker{display:none}
+.recap-coach-details p{font-size:12px;line-height:1.6;margin:6px 0 10px;overflow-wrap:anywhere}
+.recap-coach-details ul{list-style:none;padding:0;margin:6px 0}
+.recap-coach-details li{padding:5px 0;line-height:1.5}
+.training-trash{margin:24px 0 8px;border-top:1px solid var(--line);color:var(--muted)}
+.training-trash>summary{display:flex;align-items:center;gap:9px;min-height:56px;cursor:pointer;list-style:none;font-size:13px}
+.training-trash>summary::-webkit-details-marker{display:none}
+.training-trash>summary>span{flex:1}
+.training-trash>summary small{padding:3px 7px;background:var(--soft);border-radius:8px;margin-left:5px;font-size:11px}
+.training-trash-body>p{font-size:12px;line-height:1.6;margin:0 0 10px}
+.training-trash ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.training-trash li{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:12px;border:1px solid var(--line);border-radius:15px;background:var(--card)}
+.training-trash li>div{flex:1 1 130px;min-width:0}
+.training-trash li b{display:block;color:var(--ink);font-size:14px;overflow-wrap:anywhere}
+.training-trash li small{display:block;margin-top:4px;font-size:12px}
+.training-trash li button{min-height:44px;font-size:12px;padding:10px;gap:6px}
+.trash-empty{padding:14px 0;font-size:13px}
+@media(prefers-reduced-motion:reduce){.session-recap .recap-chevron{transition:none}}

@@ -1,0 +1,4 @@
+import {proxySupabase,supabaseEnabled} from '../../../../lib/supabase/server';
+import {env} from '../../../../lib/netcup-cloudflare';
+import {getChatGPTUser} from '../../../chatgpt-auth';
+export async function GET(_req:Request,{params}:{params:Promise<{id:string}>}){if(supabaseEnabled()){const {id}=await params;return proxySupabase(_req,'/media/'+id);}const auth=await getChatGPTUser();if(!auth)return new Response('Bitte anmelden',{status:401});const {id}=await params;if(!/^[0-9a-f-]{36}$/.test(id))return new Response('Nicht gefunden',{status:404});const object=await env.BUCKET?.get(auth.userId+'/'+id);if(!object)return new Response('Nicht gefunden',{status:404});return new Response(object.body,{headers:{'Content-Type':object.httpMetadata?.contentType||'image/jpeg','Cache-Control':'private, no-store','X-Content-Type-Options':'nosniff'}});}

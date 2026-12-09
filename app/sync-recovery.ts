@@ -1,0 +1,8 @@
+import type {State} from './model.ts';
+export type SyncRecovery={id:string,account:string,at:number,local:State,remote:State};
+function database():Promise<IDBDatabase>{return new Promise((resolve,reject)=>{const r=indexedDB.open('ruhig-fit-recovery',1);r.onupgradeneeded=()=>{r.result.createObjectStore('snapshots',{keyPath:'id'});};r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(Error('Interne Sicherung nicht verfügbar.'));r.onblocked=()=>reject(Error('Interne Sicherung noch geöffnet.'));});}
+/** A conflict is preserved on this device before its automatic resolution can be saved. */
+export async function preserveSyncRecovery(account:string,local:State,remote:State){
+ const db=await database();try{await new Promise<void>((resolve,reject)=>{const tx=db.transaction('snapshots','readwrite'),store=tx.objectStore('snapshots');const r=store.getAll();r.onsuccess=()=>{const records=(r.result as SyncRecovery[]).filter(x=>x.account===account).sort((a,b)=>b.at-a.at);for(const old of records.slice(2))store.delete(old.id);store.put({id:crypto.randomUUID(),account,at:Date.now(),local,remote} satisfies SyncRecovery);};tx.oncomplete=()=>resolve();tx.onerror=()=>reject(Error('Interne Sicherung fehlgeschlagen.'));tx.onabort=()=>reject(Error('Interne Sicherung fehlgeschlagen.'));});}finally{db.close();}
+}
+export async function syncRecoverySnapshots(account:string):Promise<SyncRecovery[]>{const db=await database();try{return await new Promise((resolve,reject)=>{const tx=db.transaction('snapshots','readonly'),r=tx.objectStore('snapshots').getAll();r.onsuccess=()=>resolve((r.result as SyncRecovery[]).filter(x=>x.account===account).sort((a,b)=>b.at-a.at));r.onerror=()=>reject(Error('Sicherungen nicht verfügbar.'));});}finally{db.close();}}

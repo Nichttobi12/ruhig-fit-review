@@ -1,0 +1,151 @@
+{
+  "generatedAt": "2026-10-28",
+  "generator": "OpenAI built-in image generation",
+  "notice": "AI-generated illustrative sequences, not filmed or professionally certified instruction. Original prompt for each exercise below.",
+  "assets": [
+    {
+      "id": "knee-opening",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Supine bent knee fall-out, feet flat, one knee opens outward a little then returns. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "knee-opening-three-phases.webp",
+      "thumbnail": "knee-opening-thumb.webp"
+    },
+    {
+      "id": "pilates-march",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Supine beginner marching, knees bent feet flat, one foot lifts slightly then lowers. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "pilates-march-three-phases.webp",
+      "thumbnail": "pilates-march-thumb.webp"
+    },
+    {
+      "id": "deadbug-arms",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Supine arm-only deadbug, feet flat knees bent, arms vertical then one arm reaches overhead. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "deadbug-arms-three-phases.webp",
+      "thumbnail": "deadbug-arms-thumb.webp"
+    },
+    {
+      "id": "pilates-chestlift",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Small supine abdominal chest lift, hands gently support head, low lift shoulderblades then return. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "pilates-chestlift-three-phases.webp",
+      "thumbnail": "pilates-chestlift-thumb.webp"
+    },
+    {
+      "id": "bird-dog-arm",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: On all fours, only one arm reaches forwards, both knees stay down, then hand returns. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "bird-dog-arm-three-phases.webp",
+      "thumbnail": "bird-dog-arm-thumb.webp"
+    },
+    {
+      "id": "side-clam",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Side lying clamshell with knees bent and feet touching, upper knee opens then closes, no band. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "side-clam-three-phases.webp",
+      "thumbnail": "side-clam-thumb.webp"
+    },
+    {
+      "id": "heel-press",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Supine knees bent heels press mat, pelvis stays down, feet toes slightly lifted, subtle contraction then relax. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "heel-press-three-phases.webp",
+      "thumbnail": "heel-press-thumb.webp"
+    },
+    {
+      "id": "seated-pilates-arms",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Seated upright on stable chair, arms slightly below shoulder level, small arm circles. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "seated-pilates-arms-three-phases.webp",
+      "thumbnail": "seated-pilates-arms-thumb.webp"
+    },
+    {
+      "id": "supported-tree",
+      "prompt": "Photographic beginner balance exercise sprite: ONE 3:1 wide triptych of exactly three square panels. Same adult woman teal sportswear, bright neutral home, full body front view standing beside a sturdy wooden chair on her left, left hand gently holding chair backrest in EVERY panel. Panel1 both feet flat hip width. Panel2 right heel touches INNER LEFT ANKLE VERY LOW while RIGHT TOES STAY FIRMLY TOUCHING THE FLOOR. Right knee opens slightly outward, left leg straight but not locked. Panel3 both feet flat. The bent-leg foot MUST remain at ground level, toes on floor, heel no higher than ankle. NEVER foot on shin or calf, NEVER full yoga tree with raised foot. Viewpoint allows clear view of toes on floor. No text arrows logos or gym gear. Anatomically correct realistic educational photography, margins around whole person and chair.",
+      "image": "supported-tree-three-phases.webp",
+      "thumbnail": "supported-tree-thumb.webp"
+    },
+    {
+      "id": "warrior-two",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Warrior II with shallow knee bend and short stance, arms side at shoulder level, turn and gently bend front knee. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "warrior-two-three-phases.webp",
+      "thumbnail": "warrior-two-thumb.webp"
+    },
+    {
+      "id": "sphinx",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Low sphinx on stomach, forearms support torso elbows below shoulders, lift chest slightly then lower. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "sphinx-three-phases.webp",
+      "thumbnail": "sphinx-thumb.webp"
+    },
+    {
+      "id": "child-pose",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Comfortable childs pose, from all fours hips back toward heels with space, arms forward, forehead supported on folded towel. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "child-pose-three-phases.webp",
+      "thumbnail": "child-pose-thumb.webp"
+    },
+    {
+      "id": "seated-forward",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Seated chair forward hinge small range, feet flat, hands rest thighs, upright then slight forward hip hinge. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "seated-forward-three-phases.webp",
+      "thumbnail": "seated-forward-thumb.webp"
+    },
+    {
+      "id": "seated-eagle",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Seated gentle self hug eagle arms beginner, hands on opposite shoulders, elbows lift slightly then lower. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "seated-eagle-three-phases.webp",
+      "thumbnail": "seated-eagle-thumb.webp"
+    },
+    {
+      "id": "standing-reach",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Standing upward yoga reach, feet flat hip width, arms from sides rise gently overhead then lower. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "standing-reach-three-phases.webp",
+      "thumbnail": "standing-reach-thumb.webp"
+    },
+    {
+      "id": "lying-butterfly",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Supine butterfly pose soles together knees open gently supported by pillows, arms alongside body. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "lying-butterfly-three-phases.webp",
+      "thumbnail": "lying-butterfly-thumb.webp"
+    },
+    {
+      "id": "calf-raise",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Standing supported calf raise behind stable chair, hands on backrest, heels flat then rise onto toes. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "calf-raise-three-phases.webp",
+      "thumbnail": "calf-raise-thumb.webp"
+    },
+    {
+      "id": "knee-pushup",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Kneeling pushup with knees on mat, straight line shoulders hips knees, arms extended then shallow bend then up. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "knee-pushup-three-phases.webp",
+      "thumbnail": "knee-pushup-thumb.webp"
+    },
+    {
+      "id": "mini-bridge",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Supine glute bridge with short mini resistance band above knees, feet flat, pelvis lifts then lowers. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "mini-bridge-three-phases.webp",
+      "thumbnail": "mini-bridge-thumb.webp"
+    },
+    {
+      "id": "flat-seated-press",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Seated flat resistance therapy band chest press, band goes behind upper back not neck, hands near chest then push forward. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "flat-seated-press-three-phases.webp",
+      "thumbnail": "flat-seated-press-thumb.webp"
+    },
+    {
+      "id": "ankle-circles",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Seated ankle circles stable chair one foot just off floor ankle rotates small motion, full body visible. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "ankle-circles-three-phases.webp",
+      "thumbnail": "ankle-circles-thumb.webp"
+    },
+    {
+      "id": "neck-turn",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Seated upright on stable chair, shoulders relaxed head looks ahead then gently turns to side then ahead. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "neck-turn-three-phases.webp",
+      "thumbnail": "neck-turn-thumb.webp"
+    },
+    {
+      "id": "wrist-circles",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Seated wrist circles, elbows bent forearms forward wrists gently rotate, hands anatomically clear. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "wrist-circles-three-phases.webp",
+      "thumbnail": "wrist-circles-thumb.webp"
+    },
+    {
+      "id": "seated-knee-extension",
+      "prompt": "Use case: scientific-educational. Asset type: three-frame photographic exercise demonstration sprite for a home workout app. Make ONE wide horizontal image, exactly three equally wide square panels in a single row, overall 3:1. Same adult woman in modest teal athletic clothing, same neutral bright home room, beige mat or stable wooden chair as needed, full body and all equipment visible with margins in all panels. Each panel captures consecutive phases of ONE exercise: Seated knee extension on chair, one knee slowly extends lower leg forward, thigh stays chair seat then lowers. Left: setup. Middle: controlled movement. Right: return or end. Realistic anatomy, consistent person and camera, no gym machines, no stick figures, no text, no watermarks. Calm realistic educational photography. Show only the equipment explicitly named. Keep differences of position clear, do not add an unrelated movement.",
+      "image": "seated-knee-extension-three-phases.webp",
+      "thumbnail": "seated-knee-extension-thumb.webp"
+    }
+  ]
+}

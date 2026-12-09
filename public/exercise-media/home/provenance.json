@@ -1,0 +1,117 @@
+{
+  "date": "2026-10-28",
+  "generator": "OpenAI built-in image generation",
+  "note": "Generated images for orientation, not filmed or professionally certified demonstrations.",
+  "exercises": [
+    {
+      "id": "bridge",
+      "prompt": "Three phases of a small Pilates shoulder bridge"
+    },
+    {
+      "id": "flat-pullapart",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no outer margin or gutter. Photorealistic adult female fitness demonstrator in modest navy sportswear in a bright uncluttered home, copper bands if specified, stable chair if specified, soft neutral light. Identical camera, person, scale and room in all frames. Whole body and all equipment visible inside EACH square panel. Exercise: Sit upright on a stable chair, torso FRONT view. Hold a LONG FLAT OPEN copper colored resistance strip at chest height, arms extended slightly bent. Frame1 hands shoulder-width, frame2 hands moving apart, frame3 arms open wide to sides at chest height stretching the same flat strip. Feet rest on floor but the band is held only in hands. Natural anatomically correct body, exactly two arms and legs, clear hand grips. No text, arrows, logos, numbered labels or gym machines. Different phases of ONE exercise, never different exercises."
+    },
+    {
+      "id": "flat-seated-curl",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no outer margin or gutter. Photorealistic adult female fitness demonstrator in modest navy sportswear in a bright uncluttered home, copper bands if specified, stable chair if specified, soft neutral light. Identical camera, person, scale and room in all frames. Whole body and all equipment visible inside EACH square panel. Exercise: Sit upright on stable chair, THREE-QUARTER view. One hand anchors one end of a long flat open copper exercise strip low before the lap; the other hand holds the other end and performs a single arm biceps curl. Frame1 working elbow extended hand low, frame2 elbow bending halfway, frame3 hand near shoulder elbow down. The BAND NEVER goes under the feet or touches the legs; opposing hand anchors it. Natural anatomically correct body, exactly two arms and legs, clear hand grips. No text, arrows, logos, numbered labels or gym machines. Different phases of ONE exercise, never different exercises."
+    },
+    {
+      "id": "flat-row",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no outer margin or gutter. Photorealistic adult female fitness demonstrator in modest navy sportswear in a bright uncluttered home, copper bands if specified, stable chair if specified, soft neutral light. Identical camera, person, scale and room in all frames. Whole body and all equipment visible inside EACH square panel. Exercise: Sit ON A FLOOR MAT with both legs stretched forward knees slightly bent, side view. A long open FLAT copper resistance strip is securely looped around BOTH SHOD FEET and held at both ends. Frame1 arms extended, frame2 elbows draw back halfway, frame3 hands at lower ribs elbows beside torso. Neutral back no chair. Natural anatomically correct body, exactly two arms and legs, clear hand grips. No text, arrows, logos, numbered labels or gym machines. Different phases of ONE exercise, never different exercises."
+    },
+    {
+      "id": "flat-curl",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no outer margin or gutter. Photorealistic adult female fitness demonstrator in modest navy sportswear in a bright uncluttered home, copper bands if specified, stable chair if specified, soft neutral light. Identical camera, person, scale and room in all frames. Whole body and all equipment visible inside EACH square panel. Exercise: Stand upright ON THE MIDDLE of a long flat open copper resistance strip, both feet hip-width, three-quarter view. Hold ends of the same band at sides. Frame1 arms down, frame2 elbows curl halfway, frame3 hands toward shoulders, elbows stay by body. No handles. Natural anatomically correct body, exactly two arms and legs, clear hand grips. No text, arrows, logos, numbered labels or gym machines. Different phases of ONE exercise, never different exercises."
+    },
+    {
+      "id": "flat-rotation",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female fitness demonstrator in modest navy sportswear in a bright uncluttered home, copper bands, stable chair if specified, neutral light. Identical camera, person, scale and room in all frames. Whole body and equipment fully visible inside EACH panel. Exercise: Sit upright on stable chair FRONT view, elbows bent 90 degrees touching sides of torso, forearms forward. Hold a light long FLAT OPEN copper strip between hands. Frame1 hands near midline, frame2 forearms turn slightly outward, frame3 forearms further outward without elbows leaving sides. Small movement, shoulders down. Natural anatomically correct body and precise hand grips. No text, arrows, logos or labels. Three phases of ONE exercise."
+    },
+    {
+      "id": "mini-steps",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female fitness demonstrator in modest navy sportswear in a bright uncluttered home, copper bands, stable chair if specified, neutral light. Identical camera, person, scale and room in all frames. Whole body and equipment fully visible inside EACH panel. Exercise: Stand on floor FRONT view. A short closed copper MINI resistance band just ABOVE BOTH KNEES. Gentle knee bend. Frame1 feet hip-width, frame2 right foot steps sideways, frame3 left foot follows to restore hip-width. Whole person visible, no long band or handles. Natural anatomically correct body and precise hand grips. No text, arrows, logos or labels. Three phases of ONE exercise."
+    },
+    {
+      "id": "mini-clam",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female fitness demonstrator in modest navy sportswear in a bright uncluttered home, copper bands, stable chair if specified, neutral light. Identical camera, person, scale and room in all frames. Whole body and equipment fully visible inside EACH panel. Exercise: Lie on LEFT SIDE on floor mat, knees bent feet stacked, side/front three-quarter view. A short closed copper MINI BAND just ABOVE BOTH KNEES. Frame1 knees together, frame2 upper knee opens halfway, frame3 upper knee opened modestly. Feet remain together and pelvis stacked. Natural anatomically correct body and precise hand grips. No text, arrows, logos or labels. Three phases of ONE exercise."
+    },
+    {
+      "id": "loop-row",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female fitness demonstrator in modest navy sportswear in a bright uncluttered home, copper bands, stable chair if specified, neutral light. Identical camera, person, scale and room in all frames. Whole body and equipment fully visible inside EACH panel. Exercise: Sit ON FLOOR MAT, legs forward knees slightly bent. A LONG CLOSED COPPER RESISTANCE LOOP securely around both shod feet, hold its two sides. Frame1 arms forward, frame2 elbows draw back, frame3 hands near lower ribs. No chair, no open flat strip or handles. Natural anatomically correct body and precise hand grips. No text, arrows, logos or labels. Three phases of ONE exercise."
+    },
+    {
+      "id": "loop-curl",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female fitness demonstrator in modest navy sportswear in a bright uncluttered home, copper bands, stable chair if specified, neutral light. Identical camera, person, scale and room in all frames. Whole body and equipment fully visible inside EACH panel. Exercise: Stand upright ON BOTTOM of a LONG CLOSED copper exercise LOOP. Hold its upper section with both hands. Frame1 arms down, frame2 elbows bend halfway, frame3 hands near shoulders elbows stay at torso. Continuous closed loop visible, no handles. Natural anatomically correct body and precise hand grips. No text, arrows, logos or labels. Three phases of ONE exercise."
+    },
+    {
+      "id": "tube-curl",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female fitness demonstrator in modest navy sportswear in a bright uncluttered home, copper bands, stable chair if specified, neutral light. Identical camera, person, scale and room in all frames. Whole body and equipment fully visible inside EACH panel. Exercise: Stand upright on middle of COPPER RUBBER TUBE BAND WITH TWO BLACK HANDLES, gripping one handle in each hand. Frame1 arms down, frame2 curl halfway, frame3 handles at shoulders with elbows by torso. Show thin round tube and real handles, no flat strip. Natural anatomically correct body and precise hand grips. No text, arrows, logos or labels. Three phases of ONE exercise."
+    },
+    {
+      "id": "tube-row",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: Sit upright on stable chair, side view facing right. COPPER RUBBER TUBE WITH HANDLES secured to a fixed wall-mounted rated anchor at lower chest height in front. Frame1 arms extended gripping handles, frame2 elbows draw back, frame3 handles near ribs. Band connects to WALL ANCHOR, never to feet. Anchor clearly visible. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    },
+    {
+      "id": "chair-rise",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: Stable armless chair positioned against wall, side view, feet planted hip-width. Frame1 sitting upright, frame2 leaning slightly forward rising halfway, frame3 standing upright in front of chair. No bands, no weights. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    },
+    {
+      "id": "wall-press",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: Stand facing a solid wall, side view, hands at chest height on wall, feet comfortably back. Frame1 arms nearly extended, frame2 elbows bend body leans toward wall, frame3 close to wall elbows bent. Straight aligned trunk, heels remain grounded. No equipment. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    },
+    {
+      "id": "pelvic-tilt",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: Lie on BACK on floor mat, knees bent feet flat, arms by sides, side view. A deliberately SMALL pelvic tilt. Frame1 relaxed neutral pelvis, frame2 gently rotate pelvis toward ribs reducing lumbar gap, frame3 return neutral. Pelvis remains ON MAT throughout, no shoulder bridge, no leg lift. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    },
+    {
+      "id": "heel-slide",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: Lie on BACK on floor mat, both knees initially bent, feet flat, arms at sides, side view. Frame1 both feet near pelvis, frame2 ONE HEEL slides forward along mat knee partly extending, frame3 same heel farther forward leg near straight. Heel always on mat, other leg remains bent, torso steady. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    },
+    {
+      "id": "side-leg",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: Lie on LEFT SIDE on floor mat, whole body side/front three-quarter view, head supported on left arm, legs long pelvis stacked. Frame1 top leg resting over bottom, frame2 top leg lifts slightly, frame3 top leg raised about 30 degrees. No band, lower leg remains on mat. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    },
+    {
+      "id": "seated-breath",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: Sit comfortably upright on stable chair, feet on floor, front three-quarter view. Calm breathing exercise. Frame1 hands resting on lower ribs relaxed breath, frame2 gentle inhale chest/ribs expand subtly, frame3 gentle exhale relaxed shoulders. No exaggerated posture or breath holding, subtle realistic variation. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    },
+    {
+      "id": "cat-cow",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: On hands and knees on floor mat, side view, shoulders above hands hips above knees. Frame1 neutral spine, frame2 gentle rounded back head softly lowers, frame3 gentle opposite curve chest opens slightly without neck strain. All hands knees stay on mat, no standing. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    },
+    {
+      "id": "mountain",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: Stand upright comfortably feet hip-width on floor mat, FRONT view. Yoga mountain pose with quiet breathing. Frame1 relaxed aligned standing arms beside torso, frame2 gentle lift through crown and relaxed shoulders with subtle inhale, frame3 relaxed exhale maintaining upright posture. No arms overhead, no complex movement. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    },
+    {
+      "id": "seated-side",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: Sit upright on stable chair, FRONT view. Frame1 both arms relaxed, frame2 right arm lifts overhead, frame3 gently side bend LEFT with right arm arcing above head. Both sitting bones stay on chair, no pulling, feet grounded. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    },
+    {
+      "id": "seated-turn",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: Sit upright on stable chair, front three-quarter view. Frame1 facing forward hands on thighs, frame2 torso gently rotates to right, frame3 slightly further comfortable right rotation. Pelvis remains forward, no pulling on chair, shoulders relaxed. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    },
+    {
+      "id": "shoulder-circles",
+      "prompt": "Use case: scientific-educational. Asset: horizontal THREE-FRAME exercise sprite triptych, aspect ratio 3:1. Exactly three equal square panels side by side, no margins or gutters. Photorealistic adult female demonstrator in modest navy sportswear in a bright uncluttered home, neutral light, stable chair or mat if specified. Identical camera, person, scale and room across all frames. Entire body and all equipment fully visible within EACH square panel. Exercise: Sit upright on stable chair FRONT view, arms relaxed down. Shoulder circles: frame1 shoulders relaxed down, frame2 gently raise shoulders toward ears, frame3 shoulders roll backward and lower. Small movement, hands stay down, no weights. Natural anatomically correct body, exactly two arms and two legs. No text, arrows, logos or numbers. Three phases of ONE exercise."
+    }
+  ],
+  "equipment": [
+    {
+      "id": "flat",
+      "prompt": "Use case: product-mockup. Asset: realistic equipment identification photo for a home workout app. Single product only: One LONG OPEN FLAT resistance band, a broad thin copper latex ribbon with TWO clearly separate free ends, arranged loosely in a gentle S on a pale surface. No closed loop. Landscape composition 16:9, whole object visible, realistic materials and soft shadows, off-white background, professional neutral product photography. No words, no logos, no labels, no people, no decorative props."
+    },
+    {
+      "id": "mini",
+      "prompt": "Use case: product-mockup. Asset: realistic equipment identification photo for a home workout app. Single product only: One SHORT CLOSED MINI RESISTANCE LOOP, a broad copper fabric/latex oval loop for placement above the knees. Small oval diameter, no long strip, no handles. Landscape composition 16:9, whole object visible, realistic materials and soft shadows, off-white background, professional neutral product photography. No words, no logos, no labels, no people, no decorative props."
+    },
+    {
+      "id": "loop",
+      "prompt": "Use case: product-mockup. Asset: realistic equipment identification photo for a home workout app. Single product only: One LONG CLOSED RESISTANCE POWER LOOP, copper latex continuous flat band arranged as a long elongated oval on a pale surface. The continuous loop is clearly visible, no free ends, no handles. Landscape composition 16:9, whole object visible, realistic materials and soft shadows, off-white background, professional neutral product photography. No words, no logos, no labels, no people, no decorative props."
+    },
+    {
+      "id": "tube",
+      "prompt": "Use case: product-mockup. Asset: realistic equipment identification photo for a home workout app. Single product only: One thin round copper RUBBER RESISTANCE TUBE with TWO REAL BLACK PADDED HANDLES, one at EACH end. Neatly curved into a U on a pale surface. No extra bands. Landscape composition 16:9, whole object visible, realistic materials and soft shadows, off-white background, professional neutral product photography. No words, no logos, no labels, no people, no decorative props."
+    }
+  ]
+}

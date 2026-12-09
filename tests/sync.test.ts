@@ -1,0 +1,34 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {initial,item,type Session} from '../app/model.ts';
+import {establishedAccount,existingAccountState,shouldOfferSetup,createSyncScheduler,IDLE_SYNC_MS,EDIT_SYNC_MS,syncDelay} from '../app/sync-policy.ts';
+import {deleteCompletedTraining} from '../app/training-history.ts';
+import {restoreDeletedTraining} from '../app/training-trash.ts';
+import {mergeTrainingStates} from '../app/sync-merge.ts';
+import {stateSchema} from '../app/validation.ts';
+const session=(id:string):Session=>({id,planId:'',name:id,start:1,end:2,items:[],current:-1,timerEnd:0,timerLeft:0,paused:false,note:''});
+test('Only a confirmed new account is offered setup; old and empty established accounts skip it',()=>{const blank=initial();assert.equal(shouldOfferSetup(false,blank),true);assert.equal(shouldOfferSetup(true,blank),false);assert.equal(establishedAccount(existingAccountState(blank)),true);const old=initial();old.history=[session('old')];assert.equal(shouldOfferSetup(false,old),false);assert.equal(existingAccountState(old).setupVersion,2);assert.equal(old.setupVersion,undefined);});
+test('Offline workout and remote template edits merge without losing either training',()=>{const base=initial(),local=structuredClone(base),remote=structuredClone(base);local.history=[session('offline')];remote.plans=[{id:'p',name:'My plan',items:[item('lat')]}];const result=mergeTrainingStates(base,local,remote);assert.ok(result.data);assert.equal(result.data.history[0].id,'offline');assert.equal(result.data.plans[0].id,'p');assert.ok(stateSchema.safeParse(result.data).success);assert.deepEqual(base,initial());});
+test('Independent completed sessions and favorites from two devices are retained exactly once',()=>{const base=initial();base.favoriteExercises=['lat'];const local=structuredClone(base),remote=structuredClone(base);local.history=[session('a')];remote.history=[session('b')];local.favoriteExercises=['lat','row'];remote.favoriteExercises=['lat','chest'];const r=mergeTrainingStates(base,local,remote);assert.deepEqual(new Set(r.data!.history.map(s=>s.id)),new Set(['a','b']));assert.deepEqual(new Set(r.data!.favoriteExercises),new Set(['lat','row','chest']));assert.equal(mergeTrainingStates(base,local,local).data!.history.length,1);});
+test('Conflicting corrections and editing a deleted workout never silently replace real measurements',()=>{const base=initial();base.history=[session('a')];const local=structuredClone(base),remote=structuredClone(base);local.history[0].note='local';remote.history[0].note='other';assert.equal(mergeTrainingStates(base,local,remote).data,null);remote.history=[];assert.equal(mergeTrainingStates(base,local,remote).data,null);assert.equal(mergeTrainingStates(null,local,remote).data,null);});
+test('Deleting an unchanged workout is respected and independent fields can be merged',()=>{const base=initial();base.history=[session('a')];const local=structuredClone(base),remote=structuredClone(base);local.history=[];remote.theme='dark';const r=mergeTrainingStates(base,local,remote);assert.equal(r.data!.history.length,0);assert.equal(r.data!.theme,'dark');});
+test('Hidden and disconnected apps stop polling; edits debounce and failures back off',async()=>{let available=true,callCount=0,success=true,id=0;const timers=new Map<number,{fn:()=>void,ms:number}>();const scheduler=createSyncScheduler({available:()=>available,run:async()=>{callCount++;return success;},setTimer:(fn,ms)=>{const timerId=++id;timers.set(timerId,{fn:()=>{timers.delete(timerId);fn();},ms});return timerId;},clearTimer:t=>{timers.delete(t as number);}});scheduler.start();assert.equal([...timers.values()][0].ms,IDLE_SYNC_MS);scheduler.changed();assert.equal(timers.size,1);assert.equal([...timers.values()][0].ms,EDIT_SYNC_MS);available=false;scheduler.wake();assert.equal(timers.size,0);assert.equal(callCount,0);available=true;scheduler.wake();await new Promise(r=>setImmediate(r));assert.equal(callCount,1);assert.equal([...timers.values()][0].ms,IDLE_SYNC_MS);success=false;const run=[...timers.values()][0].fn;run();await new Promise(r=>setImmediate(r));assert.equal([...timers.values()][0].ms,120000);scheduler.stop();assert.equal(timers.size,0);assert.equal(syncDelay(30),300000);});
+
+test('Deleting a new workout while its first save is in flight never resurrects it during merge',()=>{
+ const base=initial(),remote=structuredClone(base);remote.history=[session('just-finished')];const local=deleteCompletedTraining(remote,'just-finished');
+ for(const [a,b] of [[local,remote],[remote,local]]){const result=mergeTrainingStates(base,a,b);assert.ok(result.data);assert.equal(result.data.history.length,0);assert.equal(result.data.deletedTrainings?.[0].session.id,'just-finished');assert.ok(stateSchema.safeParse(result.data).success);}
+});
+test('Explicit restoration still wins against an unchanged trash snapshot and keeps independent remote edits',()=>{
+ const source=initial();source.history=[session('restore')];const base=deleteCompletedTraining(source,'restore'),local=restoreDeletedTraining(base,'restore'),remote=structuredClone(base);remote.theme='dark';
+ const result=mergeTrainingStates(base,local,remote);assert.ok(result.data);assert.equal(result.data.history[0].id,'restore');assert.equal(result.data.deletedTrainings?.length,0);assert.equal(result.data.theme,'dark');
+});
+test('Automatic reconciliation joins offline and server sessions even after an older login lost its merge base',()=>{
+ const local=initial(),remote=initial();local.history=[session('offline')];remote.history=[session('server')];const r=mergeTrainingStates(null,local,remote,{automatic:true});assert.ok(r.data);assert.deepEqual(new Set(r.data.history.map(s=>s.id)),new Set(['offline','server']));assert.ok(r.conflicts.length);assert.ok(stateSchema.safeParse(r.data).success);
+});
+test('Automatic conflict resolution retains current edits and reports conflicts for internal recovery instead of requesting downloads',()=>{
+ const base=initial();base.history=[session('same')];const local=structuredClone(base),remote=structuredClone(base);local.history[0].note='offline correction';remote.history[0].note='server correction';remote.history.push(session('other'));
+ const r=mergeTrainingStates(base,local,remote,{automatic:true});assert.equal(r.data!.history.find(s=>s.id==='same')!.note,'offline correction');assert.ok(r.data!.history.some(s=>s.id==='other'));assert.ok(r.conflicts.length);assert.equal(remote.history[0].note,'server correction');
+});
+test('An old active snapshot cannot reopen a completed or trashed workout during automatic reconciliation',()=>{
+ const local=initial(),remote=initial();local.active={...session('done'),end:undefined};remote.history=[session('done')];assert.equal(mergeTrainingStates(null,local,remote,{automatic:true}).data!.active,null);
+});
